@@ -1,0 +1,16 @@
+{
+  "parts": [
+    {
+      "requirement": "put trainable activations on network edges"
+    },
+    {
+      "requirement": "represent each weight with a spline"
+    }
+  ],
+  "sources": [
+    {
+      "id": "Ozo7qJ5vZi",
+      "text": "While MLPs have fixed activation functions on nodes (\"neurons''), KANs have learnable activation functions on edges (\"weights''). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "files": {
+    "run_v51.py": "7d76d7358146154c63974374c13d07071bec65129fcf3815a2910292637e7556",
+    "packet_v51.py": "4c1b3f0bb32ab62d1915fc9d720ef378c69a376e6bad9affcd67ed3d4d17bb4b",
+    "relations_v5.py": "a875ab30e0f0fea995061d49172fccf01b2dd5be4659cdacd5d9aff10aa41a33",
+    "v5b/baselines.json": "0115311da8b466225b7c12c72582cd154c6cf4d1e78bf406c4b6b9242dac3f2f",
+    "v5b/labels.json": "ff5e7c8faeb6dbd11f88476482f68f9ca779bb96fce78ab91faf83ed749ea5be",
+    "v5/protocol.json": "845cc7c8498721c95d53429bd025c365a14b4c036d2937f35566e10a2459c8a8"
+  },
+  "groups": [
+    "9FDErIfoVE",
+    "IqHeDe2lbl",
+    "AoraWUmpLU",
+    "reZKq6hjOZ",
+    "sTyrh0LjoH",
+    "GySIAKEwtZ",
+    "C7BIQRM57T",
+    "ed7zI29lRF",
+    "v13yQBxhut",
+    "HcY3fbVDqa",
+    "qjoDJjVZxB",
+    "NltQraRnbW",
+    "vMfJM9oBYL",
+    "jTaxGFy34h",
+    "iaHghgG8NR",
+    "LPUr2CexmX"
+  ],
+  "primary": "V5.1 vs V3 on independent batch B. Strict reductions in BOTH false positive and false negative count. No abstentions.",
+  "secondary": "V4 automatic, V5.0 and V5.1 advisory, component deletion ablation, flags on V3 errors.",
+  "adaptation": "A used for V5.1 design only, never pool the two batches to claim out-of-sample performance."
+}

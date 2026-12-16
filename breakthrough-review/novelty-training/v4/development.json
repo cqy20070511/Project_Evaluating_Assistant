@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "G6dMvRuhFr",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine video guidance with trajectory-level action generation",
+        "start": 871,
+        "end": 1241,
+        "quote": " We propose a framework that uses trajectory level action generation in combination with video guidance to enable an agent to solve complex tasks without any external supervision, e.g., rewards, action labels, or segmentation masks. We validate the proposed approach on 8 tasks in Libero, 6 tasks in MetaWorld, 4 tasks in Calvin, and 12 tasks in iThor Visual Navigation.",
+        "score": 0.9957605784410709,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "video guidance with trajectory-level action generation",
+            "score": 0.9651468823305859,
+            "gain": -0.030613696110485034
+          },
+          {
+            "term": "trajectory-level",
+            "relaxed": "combine video guidance with action generation",
+            "score": 0.9947013253876481,
+            "gain": -0.001059253053422804
+          }
+        ]
+      },
+      {
+        "requirement": "validate on eight Libero tasks",
+        "start": 871,
+        "end": 1241,
+        "quote": " We propose a framework that uses trajectory level action generation in combination with video guidance to enable an agent to solve complex tasks without any external supervision, e.g., rewards, action labels, or segmentation masks. We validate the proposed approach on 8 tasks in Libero, 6 tasks in MetaWorld, 4 tasks in Calvin, and 12 tasks in iThor Visual Navigation.",
+        "score": 0.9776617228050781,
+        "tests": [
+          {
+            "term": "eight",
+            "relaxed": "validate on Libero tasks",
+            "score": 0.9666756859432802,
+            "gain": -0.010986036861797888
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "G6dMvRuhFr",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine video guidance with trajectory-level action generation",
+        "start": 871,
+        "end": 1241,
+        "quote": " We propose a framework that uses trajectory level action generation in combination with video guidance to enable an agent to solve complex tasks without any external supervision, e.g., rewards, action labels, or segmentation masks. We validate the proposed approach on 8 tasks in Libero, 6 tasks in MetaWorld, 4 tasks in Calvin, and 12 tasks in iThor Visual Navigation.",
+        "score": 0.9957605784410709,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "video guidance with trajectory-level action generation",
+            "score": 0.9651468823305859,
+            "gain": -0.030613696110485034
+          },
+          {
+            "term": "trajectory-level",
+            "relaxed": "combine video guidance with action generation",
+            "score": 0.9947013253876481,
+            "gain": -0.001059253053422804
+          }
+        ]
+      },
+      {
+        "requirement": "validate on eight Libero tasks with randomized camera viewpoints",
+        "start": 871,
+        "end": 1241,
+        "quote": " We propose a framework that uses trajectory level action generation in combination with video guidance to enable an agent to solve complex tasks without any external supervision, e.g., rewards, action labels, or segmentation masks. We validate the proposed approach on 8 tasks in Libero, 6 tasks in MetaWorld, 4 tasks in Calvin, and 12 tasks in iThor Visual Navigation.",
+        "score": 0.00117711704480752,
+        "tests": [
+          {
+            "term": "eight",
+            "relaxed": "validate on Libero tasks with randomized camera viewpoints",
+            "score": 0.12137826290033848,
+            "gain": 0.12020114585553096
+          },
+          {
+            "term": "randomized",
+            "relaxed": "validate on eight Libero tasks with camera viewpoints",
+            "score": 0.8354946796474436,
+            "gain": 0.8343175626026361
+          },
+          {
+            "term": "camera",
+            "relaxed": "validate on eight Libero tasks with randomized viewpoints",
+            "score": 0.0007975640066420147,
+            "gain": -0.0003795530381655053
+          },
+          {
+            "term": "viewpoints",
+            "relaxed": "validate on eight Libero tasks with randomized camera",
+            "score": 0.008476939965374602,
+            "gain": 0.007299822920567083
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qDJAqZ655g",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "integrate linear temporal logic with differentiable simulation",
+        "start": 355,
+        "end": 759,
+        "quote": " To address these limitations, recent studies advocate the use of formal specification languages such as linear temporal logic (LTL), enabling the derivation of correct-by-construction learning objectives from the specified requirements. However, the sparse rewards associated with LTL specifications make learning extremely difficult, whereas dense heuristic-based rewards risk compromising correctness.",
+        "score": 0.001731800829306534,
+        "tests": [
+          {
+            "term": "integrate",
+            "relaxed": "linear temporal logic with differentiable simulation",
+            "score": 0.0013751138148383596,
+            "gain": -0.00035668701446817433
+          },
+          {
+            "term": "simulation",
+            "relaxed": "integrate linear temporal logic with differentiable",
+            "score": 0.005933992682641825,
+            "gain": 0.0042021918533352905
+          }
+        ]
+      },
+      {
+        "requirement": "use soft labeling for differentiable rewards and states",
+        "start": 995,
+        "end": 1187,
+        "quote": " Our approach introduces soft labeling to achieve differentiable rewards and states, effectively mitigating the sparse-reward issue intrinsic to LTL without compromising objective correctness.",
+        "score": 0.993802051243063,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "qDJAqZ655g",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "integrate linear temporal logic with differentiable simulation",
+        "start": 355,
+        "end": 759,
+        "quote": " To address these limitations, recent studies advocate the use of formal specification languages such as linear temporal logic (LTL), enabling the derivation of correct-by-construction learning objectives from the specified requirements. However, the sparse rewards associated with LTL specifications make learning extremely difficult, whereas dense heuristic-based rewards risk compromising correctness.",
+        "score": 0.001731800829306534,
+        "tests": [
+          {
+            "term": "integrate",
+            "relaxed": "linear temporal logic with differentiable simulation",
+            "score": 0.0013751138148383596,
+            "gain": -0.00035668701446817433
+          },
+          {
+            "term": "simulation",
+            "relaxed": "integrate linear temporal logic with differentiable",
+            "score": 0.005933992682641825,
+            "gain": 0.0042021918533352905
+          }
+        ]
+      },
+      {
+        "requirement": "use temperature-annealed soft labeling for differentiable rewards and states",
+        "start": 995,
+        "end": 1187,
+        "quote": " Our approach introduces soft labeling to achieve differentiable rewards and states, effectively mitigating the sparse-reward issue intrinsic to LTL without compromising objective correctness.",
+        "score": 0.25903122110329935,
+        "tests": [
+          {
+            "term": "temperature-annealed",
+            "relaxed": "use soft labeling for differentiable rewards and states",
+            "score": 0.993802051243063,
+            "gain": 0.7347708301397636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "GcvLoqOoXL",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "analyze the conditional score approximation in DPS",
+        "start": 322,
+        "end": 1025,
+        "quote": " While in this paper, we demonstrate that the conditional score approximation employed by DPS is not as effective as previously assumed, but rather aligns more closely with the principle of maximizing a posterior (MAP). This assertion is substantiated through an examination of DPS on 512$\\times$512 ImageNet images, revealing that: 1) DPS\u2019s conditional score estimation significantly diverges from the score of a well-trained conditional diffusion model and is even inferior to the unconditional score; 2) The mean of DPS\u2019s conditional score estimation deviates significantly from zero, rendering it an invalid score estimation; 3) DPS generates high-quality samples with significantly lower diversity.",
+        "score": 0.9948422041913673,
+        "tests": [
+          {
+            "term": "analyze",
+            "relaxed": "the conditional score approximation in DPS",
+            "score": 0.9777435009918628,
+            "gain": -0.01709870319950446
+          }
+        ]
+      },
+      {
+        "requirement": "compare it to posterior maximization on adversarially perturbed ImageNet",
+        "start": 322,
+        "end": 1025,
+        "quote": " While in this paper, we demonstrate that the conditional score approximation employed by DPS is not as effective as previously assumed, but rather aligns more closely with the principle of maximizing a posterior (MAP). This assertion is substantiated through an examination of DPS on 512$\\times$512 ImageNet images, revealing that: 1) DPS\u2019s conditional score estimation significantly diverges from the score of a well-trained conditional diffusion model and is even inferior to the unconditional score; 2) The mean of DPS\u2019s conditional score estimation deviates significantly from zero, rendering it an invalid score estimation; 3) DPS generates high-quality samples with significantly lower diversity.",
+        "score": 0.07950179814399208,
+        "tests": [
+          {
+            "term": "compare",
+            "relaxed": "it to posterior maximization on adversarially perturbed ImageNet",
+            "score": 0.06168528952563245,
+            "gain": -0.01781650861835963
+          },
+          {
+            "term": "maximization",
+            "relaxed": "compare it to posterior on adversarially perturbed ImageNet",
+            "score": 0.13404593663606118,
+            "gain": 0.0545441384920691
+          },
+          {
+            "term": "adversarially",
+            "relaxed": "compare it to posterior maximization on perturbed ImageNet",
+            "score": 0.9332973538872298,
+            "gain": 0.8537955557432377
+          },
+          {
+            "term": "perturbed",
+            "relaxed": "compare it to posterior maximization on adversarially ImageNet",
+            "score": 0.8081192529839434,
+            "gain": 0.7286174548399513
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dCWSVAbWXM",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "use reverse distillation across domains",
+        "start": 597,
+        "end": 922,
+        "quote": " To address this issue, we propose a novel Cross-Domain Distillation (CDD) framework based on the widely studied reverse distillation (RD) paradigm. Specifically, we design a Domain-Specific Training, which divides the training set into multiple domains with lower anomaly ratios and train a domain-specific student for each.",
+        "score": 0.957725238730345,
+        "tests": []
+      },
+      {
+        "requirement": "train a separate quantized student per domain",
+        "start": 597,
+        "end": 922,
+        "quote": " To address this issue, we propose a novel Cross-Domain Distillation (CDD) framework based on the widely studied reverse distillation (RD) paradigm. Specifically, we design a Domain-Specific Training, which divides the training set into multiple domains with lower anomaly ratios and train a domain-specific student for each.",
+        "score": 0.9779532577178154,
+        "tests": [
+          {
+            "term": "separate",
+            "relaxed": "train a quantized student per domain",
+            "score": 0.9780092129560842,
+            "gain": 5.595523826884552e-05
+          },
+          {
+            "term": "quantized",
+            "relaxed": "train a separate student per domain",
+            "score": 0.9780029406324267,
+            "gain": 4.9682914611270945e-05
+          },
+          {
+            "term": "per",
+            "relaxed": "train a separate quantized student domain",
+            "score": 0.9660930794361746,
+            "gain": -0.011860178281640765
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fWXYD0ZCdd",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "find compact low-rank recurrent networks using matching pursuit",
+        "start": 797,
+        "end": 1070,
+        "quote": " Building on this framework, we propose a method for finding the smallest low-rank RNN to implement a given dynamical system using a variant of orthogonal matching pursuit. We also show how to use regression-based fitting to obtain low-rank RNNs with time-varying dynamics.",
+        "score": 0.0022048704056675376,
+        "tests": [
+          {
+            "term": "compact",
+            "relaxed": "find low-rank recurrent networks using matching pursuit",
+            "score": 0.002014886061643441,
+            "gain": -0.00018998434402409678
+          }
+        ]
+      },
+      {
+        "requirement": "fit time-varying dynamics with regression",
+        "start": 797,
+        "end": 1070,
+        "quote": " Building on this framework, we propose a method for finding the smallest low-rank RNN to implement a given dynamical system using a variant of orthogonal matching pursuit. We also show how to use regression-based fitting to obtain low-rank RNNs with time-varying dynamics.",
+        "score": 0.9908794907392048,
+        "tests": [
+          {
+            "term": "fit",
+            "relaxed": "time-varying dynamics with regression",
+            "score": 0.8991838497197839,
+            "gain": -0.09169564101942085
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fWXYD0ZCdd",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "find compact low-rank recurrent networks using matching pursuit",
+        "start": 797,
+        "end": 1070,
+        "quote": " Building on this framework, we propose a method for finding the smallest low-rank RNN to implement a given dynamical system using a variant of orthogonal matching pursuit. We also show how to use regression-based fitting to obtain low-rank RNNs with time-varying dynamics.",
+        "score": 0.0022048704056675376,
+        "tests": [
+          {
+            "term": "compact",
+            "relaxed": "find low-rank recurrent networks using matching pursuit",
+            "score": 0.002014886061643441,
+            "gain": -0.00018998434402409678
+          }
+        ]
+      },
+      {
+        "requirement": "fit time-varying dynamics with robust Huber regression",
+        "start": 797,
+        "end": 1070,
+        "quote": " Building on this framework, we propose a method for finding the smallest low-rank RNN to implement a given dynamical system using a variant of orthogonal matching pursuit. We also show how to use regression-based fitting to obtain low-rank RNNs with time-varying dynamics.",
+        "score": 0.802770693478986,
+        "tests": [
+          {
+            "term": "fit",
+            "relaxed": "time-varying dynamics with robust Huber regression",
+            "score": 0.9286036662349539,
+            "gain": 0.12583297275596794
+          },
+          {
+            "term": "robust",
+            "relaxed": "fit time-varying dynamics with Huber regression",
+            "score": 0.94591322663998,
+            "gain": 0.143142533160994
+          },
+          {
+            "term": "huber",
+            "relaxed": "fit time-varying dynamics with robust regression",
+            "score": 0.9871294077658745,
+            "gain": 0.18435871428688855
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zmlhP8myaT",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "explain shortcut learning through extent and amplitude bias",
+        "start": 487,
+        "end": 979,
+        "quote": " By investigating the relations among extent bias, amplitude bias, and learning priorities in SSL, we demonstrate that learning dynamics is fundamentally governed by the dimensional properties and amplitude of features rather than their semantic importance. Our analysis reveals how the eigenvalues of the feature cross-correlation matrix influence which features are learned earlier, providing insights into why models preferentially learn shortcut features over more generalizable features.",
+        "score": 0.987384685289303,
+        "tests": [
+          {
+            "term": "explain",
+            "relaxed": "shortcut learning through extent and amplitude bias",
+            "score": 0.15309147816925078,
+            "gain": -0.8342932071200522
+          }
+        ]
+      },
+      {
+        "requirement": "link learning priority to feature dimensionality and amplitude",
+        "start": 487,
+        "end": 979,
+        "quote": " By investigating the relations among extent bias, amplitude bias, and learning priorities in SSL, we demonstrate that learning dynamics is fundamentally governed by the dimensional properties and amplitude of features rather than their semantic importance. Our analysis reveals how the eigenvalues of the feature cross-correlation matrix influence which features are learned earlier, providing insights into why models preferentially learn shortcut features over more generalizable features.",
+        "score": 0.9955297554672504,
+        "tests": [
+          {
+            "term": "link",
+            "relaxed": "learning priority to feature dimensionality and amplitude",
+            "score": 0.8308484517999806,
+            "gain": -0.16468130366726985
+          },
+          {
+            "term": "priority",
+            "relaxed": "link learning to feature dimensionality and amplitude",
+            "score": 0.9862824971847798,
+            "gain": -0.009247258282470638
+          },
+          {
+            "term": "dimensionality",
+            "relaxed": "link learning priority to feature and amplitude",
+            "score": 0.9941175402095512,
+            "gain": -0.0014122152576991898
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zmlhP8myaT",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "explain shortcut learning through extent and amplitude bias",
+        "start": 330,
+        "end": 744,
+        "quote": " We present a theoretical framework that analyzes this shortcut learning phenomenon through the lens of $\\textit{extent bias}$ and $\\textit{amplitude bias}$. By investigating the relations among extent bias, amplitude bias, and learning priorities in SSL, we demonstrate that learning dynamics is fundamentally governed by the dimensional properties and amplitude of features rather than their semantic importance.",
+        "score": 0.9912017623229704,
+        "tests": [
+          {
+            "term": "explain",
+            "relaxed": "shortcut learning through extent and amplitude bias",
+            "score": 0.9415769348590577,
+            "gain": -0.049624827463912724
+          }
+        ]
+      },
+      {
+        "requirement": "derive a closed-form ranking of features from dimensionality and amplitude",
+        "start": 330,
+        "end": 744,
+        "quote": " We present a theoretical framework that analyzes this shortcut learning phenomenon through the lens of $\\textit{extent bias}$ and $\\textit{amplitude bias}$. By investigating the relations among extent bias, amplitude bias, and learning priorities in SSL, we demonstrate that learning dynamics is fundamentally governed by the dimensional properties and amplitude of features rather than their semantic importance.",
+        "score": 0.9785287320920452,
+        "tests": [
+          {
+            "term": "derive",
+            "relaxed": "a closed-form ranking of features from dimensionality and amplitude",
+            "score": 0.9792987593404227,
+            "gain": 0.0007700272483774917
+          },
+          {
+            "term": "closed-form",
+            "relaxed": "derive a ranking of features from dimensionality and amplitude",
+            "score": 0.9629308802966359,
+            "gain": -0.01559785179540929
+          },
+          {
+            "term": "ranking",
+            "relaxed": "derive a closed-form of features from dimensionality and amplitude",
+            "score": 0.9736577267994369,
+            "gain": -0.00487100529260831
+          },
+          {
+            "term": "dimensionality",
+            "relaxed": "derive a closed-form ranking of features from and amplitude",
+            "score": 0.9868751572090382,
+            "gain": 0.008346425116993017
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DQfHkEcUqV",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "train an autoregressive network on selected Markov chain states",
+        "start": 964,
+        "end": 1213,
+        "quote": " Our approach uses selected states from Markov chains as a source of training data for an autoregressive inference network, which is then able to generate novel sequences at test time that extrapolate along the sequence-level properties of interest.",
+        "score": 0.9936052113415355,
+        "tests": []
+      },
+      {
+        "requirement": "generate novel sequences extrapolating along target properties",
+        "start": 964,
+        "end": 1213,
+        "quote": " Our approach uses selected states from Markov chains as a source of training data for an autoregressive inference network, which is then able to generate novel sequences at test time that extrapolate along the sequence-level properties of interest.",
+        "score": 0.9732655699220955,
+        "tests": [
+          {
+            "term": "extrapolating",
+            "relaxed": "generate novel sequences along target properties",
+            "score": 0.9850946045974179,
+            "gain": 0.01182903467532248
+          },
+          {
+            "term": "target",
+            "relaxed": "generate novel sequences extrapolating along properties",
+            "score": 0.9646276143165045,
+            "gain": -0.008637955605590997
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "DQfHkEcUqV",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "train an autoregressive network on selected Markov chain states",
+        "start": 964,
+        "end": 1213,
+        "quote": " Our approach uses selected states from Markov chains as a source of training data for an autoregressive inference network, which is then able to generate novel sequences at test time that extrapolate along the sequence-level properties of interest.",
+        "score": 0.9936052113415355,
+        "tests": []
+      },
+      {
+        "requirement": "generate novel sequences with guaranteed extrapolation bounds",
+        "start": 964,
+        "end": 1213,
+        "quote": " Our approach uses selected states from Markov chains as a source of training data for an autoregressive inference network, which is then able to generate novel sequences at test time that extrapolate along the sequence-level properties of interest.",
+        "score": 0.9662276406062309,
+        "tests": [
+          {
+            "term": "extrapolation",
+            "relaxed": "generate novel sequences with guaranteed bounds",
+            "score": 0.013419444997285916,
+            "gain": -0.952808195608945
+          },
+          {
+            "term": "bounds",
+            "relaxed": "generate novel sequences with guaranteed extrapolation",
+            "score": 0.9741753739227739,
+            "gain": 0.007947733316542971
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2mDquK2qMI",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "generate samples with single-step inference",
+        "start": 167,
+        "end": 452,
+        "quote": " However, their reliance on multi-step sampling requires repeated neural network evaluations, leading to high computational cost. We propose FlowFit, a family of generative models that enables high-quality sample generation through both single-phase training and single-step inference.",
+        "score": 0.0025381484801659257,
+        "tests": [
+          {
+            "term": "generate",
+            "relaxed": "samples with single-step inference",
+            "score": 0.005225626343445479,
+            "gain": 0.0026874778632795535
+          }
+        ]
+      },
+      {
+        "requirement": "approximate flow trajectories using time-dependent basis functions",
+        "start": 452,
+        "end": 812,
+        "quote": " FlowFit learns to approximate the continuous flow trajectory between latent noise \\(x_0\\) and data \\(x_1\\) by fitting a basis of functions parameterized over time \\(t \\in [0, 1]\\) during training. At inference time, sampling is performed by simply evaluating the flow only at the terminal time \\(t = 1\\), avoiding iterative denoising or numerical integration.",
+        "score": 0.9824503364088897,
+        "tests": [
+          {
+            "term": "trajectories",
+            "relaxed": "approximate flow using time-dependent basis functions",
+            "score": 0.9859876377871796,
+            "gain": 0.003537301378289892
+          },
+          {
+            "term": "time-dependent",
+            "relaxed": "approximate flow trajectories using basis functions",
+            "score": 0.983048579774678,
+            "gain": 0.0005982433657882869
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2mDquK2qMI",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "generate samples with single-step inference",
+        "start": 167,
+        "end": 452,
+        "quote": " However, their reliance on multi-step sampling requires repeated neural network evaluations, leading to high computational cost. We propose FlowFit, a family of generative models that enables high-quality sample generation through both single-phase training and single-step inference.",
+        "score": 0.0025381484801659257,
+        "tests": [
+          {
+            "term": "generate",
+            "relaxed": "samples with single-step inference",
+            "score": 0.005225626343445479,
+            "gain": 0.0026874778632795535
+          }
+        ]
+      },
+      {
+        "requirement": "approximate flow trajectories using orthogonal time-dependent basis functions",
+        "start": 452,
+        "end": 812,
+        "quote": " FlowFit learns to approximate the continuous flow trajectory between latent noise \\(x_0\\) and data \\(x_1\\) by fitting a basis of functions parameterized over time \\(t \\in [0, 1]\\) during training. At inference time, sampling is performed by simply evaluating the flow only at the terminal time \\(t = 1\\), avoiding iterative denoising or numerical integration.",
+        "score": 0.5428014940825279,
+        "tests": [
+          {
+            "term": "trajectories",
+            "relaxed": "approximate flow using orthogonal time-dependent basis functions",
+            "score": 0.19421361426636805,
+            "gain": -0.3485878798161598
+          },
+          {
+            "term": "orthogonal",
+            "relaxed": "approximate flow trajectories using time-dependent basis functions",
+            "score": 0.9824503364088897,
+            "gain": 0.4396488423263618
+          },
+          {
+            "term": "time-dependent",
+            "relaxed": "approximate flow trajectories using orthogonal basis functions",
+            "score": 0.042312048895260385,
+            "gain": -0.5004894451872675
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "KZII3faAs2",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "evaluate explanations for graph neural networks",
+        "start": 193,
+        "end": 475,
+        "quote": " Graph Neural Networks (GNNs), which excel in processing graph-structured data, have seen significant advancements, but explainability for GNNs is still in its early stages. Existing approaches fall into two broad categories: post-hoc explainers and inherently interpretable models.",
+        "score": 0.15538522581795522,
+        "tests": [
+          {
+            "term": "evaluate",
+            "relaxed": "explanations for graph neural networks",
+            "score": 0.9565858742148285,
+            "gain": 0.8012006483968733
+          }
+        ]
+      },
+      {
+        "requirement": "measure both instance and model level explanations",
+        "start": 366,
+        "end": 679,
+        "quote": " Existing approaches fall into two broad categories: post-hoc explainers and inherently interpretable models. Their evaluation is often limited to synthetic datasets for which ground truth explanations are available, or conducted with the assumption that each XAI method extracts explanations for a fixed network.",
+        "score": 0.9084820561546969,
+        "tests": [
+          {
+            "term": "measure",
+            "relaxed": "both instance and model level explanations",
+            "score": 0.3588468951597124,
+            "gain": -0.5496351609949846
+          },
+          {
+            "term": "both",
+            "relaxed": "measure instance and model level explanations",
+            "score": 0.9568248446982129,
+            "gain": 0.048342788543516035
+          },
+          {
+            "term": "instance",
+            "relaxed": "measure both and model level explanations",
+            "score": 0.9709006734020393,
+            "gain": 0.062418617247342434
+          },
+          {
+            "term": "level",
+            "relaxed": "measure both instance and model explanations",
+            "score": 0.9127448558080616,
+            "gain": 0.004262799653364735
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WFlLqUmb9v",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "aggregate frequency information from STFT windows",
+        "start": 390,
+        "end": 807,
+        "quote": " We propose the Frequency Information Aggregation (FIA-Net), a model that can utilize two backbone architectures: the Window-Mixing MLP (WM-MLP), which aggregates adjacent window information in the frequency domain, and the Hyper-Complex MLP (HC-MLP), which treats the set of STFT windows as hyper-complex (HC) valued vectors. and employ HC algebra to efficiently combine information from all STFT windows altogether.",
+        "score": 0.9732481279556467,
+        "tests": [
+          {
+            "term": "aggregate",
+            "relaxed": "frequency information from STFT windows",
+            "score": 0.757581602977613,
+            "gain": -0.21566652497803374
+          }
+        ]
+      },
+      {
+        "requirement": "combine all windows using hyper-complex algebra",
+        "start": 390,
+        "end": 807,
+        "quote": " We propose the Frequency Information Aggregation (FIA-Net), a model that can utilize two backbone architectures: the Window-Mixing MLP (WM-MLP), which aggregates adjacent window information in the frequency domain, and the Hyper-Complex MLP (HC-MLP), which treats the set of STFT windows as hyper-complex (HC) valued vectors. and employ HC algebra to efficiently combine information from all STFT windows altogether.",
+        "score": 0.8495399936649429,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "q6CM6UdP3K",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "use implicit neural networks for climate data",
+        "start": 659,
+        "end": 876,
+        "quote": " In response to these challenges, we introduce a modality-agnostic learning framework utilizing implicit neural networks. Our model effectively compresses a large volume of climate data into a manageable latent codec.",
+        "score": 0.9623071607377833,
+        "tests": []
+      },
+      {
+        "requirement": "compress climate observations into a latent codec",
+        "start": 659,
+        "end": 876,
+        "quote": " In response to these challenges, we introduce a modality-agnostic learning framework utilizing implicit neural networks. Our model effectively compresses a large volume of climate data into a manageable latent codec.",
+        "score": 0.9752928632117825,
+        "tests": [
+          {
+            "term": "compress",
+            "relaxed": "climate observations into a latent codec",
+            "score": 0.7669758743765114,
+            "gain": -0.20831698883527117
+          },
+          {
+            "term": "observations",
+            "relaxed": "compress climate into a latent codec",
+            "score": 0.970167200054106,
+            "gain": -0.0051256631576765965
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rasMAgd72Q",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine prior injection with degradation removal",
+        "start": 345,
+        "end": 645,
+        "quote": " To address this, we introduce a new learning paradigm: simultaneous prior injection and degradation removal (SPIDER). Unlike prior approaches, SPIDER injects semantic priors before degradation removal, thereby preserving identity-relevant features and mitigating the impact of corrupted LQ features.",
+        "score": 0.9730009400975256,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "prior injection with degradation removal",
+            "score": 0.3837187908704631,
+            "gain": -0.5892821492270625
+          }
+        ]
+      },
+      {
+        "requirement": "inject semantic priors before degradation removal",
+        "start": 345,
+        "end": 645,
+        "quote": " To address this, we introduce a new learning paradigm: simultaneous prior injection and degradation removal (SPIDER). Unlike prior approaches, SPIDER injects semantic priors before degradation removal, thereby preserving identity-relevant features and mitigating the impact of corrupted LQ features.",
+        "score": 0.9735106379483205,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "rasMAgd72Q",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine prior injection with degradation removal",
+        "start": 345,
+        "end": 645,
+        "quote": " To address this, we introduce a new learning paradigm: simultaneous prior injection and degradation removal (SPIDER). Unlike prior approaches, SPIDER injects semantic priors before degradation removal, thereby preserving identity-relevant features and mitigating the impact of corrupted LQ features.",
+        "score": 0.9730009400975256,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "prior injection with degradation removal",
+            "score": 0.3837187908704631,
+            "gain": -0.5892821492270625
+          }
+        ]
+      },
+      {
+        "requirement": "inject semantic priors from text captions before degradation removal",
+        "start": 345,
+        "end": 645,
+        "quote": " To address this, we introduce a new learning paradigm: simultaneous prior injection and degradation removal (SPIDER). Unlike prior approaches, SPIDER injects semantic priors before degradation removal, thereby preserving identity-relevant features and mitigating the impact of corrupted LQ features.",
+        "score": 0.0001711575818881386,
+        "tests": [
+          {
+            "term": "text",
+            "relaxed": "inject semantic priors from captions before degradation removal",
+            "score": 0.00025923483938184637,
+            "gain": 8.807725749370777e-05
+          },
+          {
+            "term": "captions",
+            "relaxed": "inject semantic priors from text before degradation removal",
+            "score": 0.0018017025410568038,
+            "gain": 0.0016305449591686653
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xrazpGhJ10",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn text embeddings with a WordNet-derived resource",
+        "start": 886,
+        "end": 1184,
+        "quote": " The alignment transform is learned from textual embeddings alone thus avoiding large-scale retraining of VLMs from image-text pairs. This simple method outperforms other methods of creating image-joint text embeddings including even those by fine-tuning the encoders using the same synonyms lists.",
+        "score": 0.00014887508385780503,
+        "tests": [
+          {
+            "term": "wordnet-derived",
+            "relaxed": "learn text embeddings with a resource",
+            "score": 0.5931577527729519,
+            "gain": 0.593008877689094
+          },
+          {
+            "term": "resource",
+            "relaxed": "learn text embeddings with a WordNet-derived",
+            "score": 0.00010899510354849805,
+            "gain": -3.9879980309306986e-05
+          }
+        ]
+      },
+      {
+        "requirement": "align CLIP embeddings while preserving image-text similarities",
+        "start": 721,
+        "end": 1019,
+        "quote": " We then train an alignment transformation to map existing VLM (CLIP) embeddings to bring synonymous embeddings closer while also preserving image-text similarities. The alignment transform is learned from textual embeddings alone thus avoiding large-scale retraining of VLMs from image-text pairs.",
+        "score": 0.0037128914360336548,
+        "tests": [
+          {
+            "term": "align",
+            "relaxed": "CLIP embeddings while preserving image-text similarities",
+            "score": 0.0016629584007180594,
+            "gain": -0.0020499330353155954
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xrazpGhJ10",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn text embeddings with a WordNet-derived resource",
+        "start": 886,
+        "end": 1184,
+        "quote": " The alignment transform is learned from textual embeddings alone thus avoiding large-scale retraining of VLMs from image-text pairs. This simple method outperforms other methods of creating image-joint text embeddings including even those by fine-tuning the encoders using the same synonyms lists.",
+        "score": 0.00014887508385780503,
+        "tests": [
+          {
+            "term": "wordnet-derived",
+            "relaxed": "learn text embeddings with a resource",
+            "score": 0.5931577527729519,
+            "gain": 0.593008877689094
+          },
+          {
+            "term": "resource",
+            "relaxed": "learn text embeddings with a WordNet-derived",
+            "score": 0.00010899510354849805,
+            "gain": -3.9879980309306986e-05
+          }
+        ]
+      },
+      {
+        "requirement": "align CLIP embeddings while preserving image-text similarities in five languages",
+        "start": 721,
+        "end": 1019,
+        "quote": " We then train an alignment transformation to map existing VLM (CLIP) embeddings to bring synonymous embeddings closer while also preserving image-text similarities. The alignment transform is learned from textual embeddings alone thus avoiding large-scale retraining of VLMs from image-text pairs.",
+        "score": 0.0002194609894393932,
+        "tests": [
+          {
+            "term": "align",
+            "relaxed": "CLIP embeddings while preserving image-text similarities in five languages",
+            "score": 0.00025450273098971,
+            "gain": 3.504174155031679e-05
+          },
+          {
+            "term": "five",
+            "relaxed": "align CLIP embeddings while preserving image-text similarities in languages",
+            "score": 0.005484714101739186,
+            "gain": 0.005265253112299793
+          },
+          {
+            "term": "languages",
+            "relaxed": "align CLIP embeddings while preserving image-text similarities in five",
+            "score": 7.590660875921748e-05,
+            "gain": -0.00014355438068017572
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c4w1TqcSi0",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "train language model agents with iterative ranking and selection",
+        "start": 486,
+        "end": 684,
+        "quote": " At its core, Optima employs an iterative generate, rank, select, and train paradigm, incorporating a reward function that balances task performance, token efficiency, and communication readability.",
+        "score": 0.8747058477094143,
+        "tests": [
+          {
+            "term": "agents",
+            "relaxed": "train language model with iterative ranking and selection",
+            "score": 0.9822012976324055,
+            "gain": 0.1074954499229912
+          },
+          {
+            "term": "selection",
+            "relaxed": "train language model agents with iterative ranking and",
+            "score": 0.009190994782286396,
+            "gain": -0.8655148529271279
+          }
+        ]
+      },
+      {
+        "requirement": "reward task performance token efficiency and communication readability",
+        "start": 486,
+        "end": 684,
+        "quote": " At its core, Optima employs an iterative generate, rank, select, and train paradigm, incorporating a reward function that balances task performance, token efficiency, and communication readability.",
+        "score": 0.9826596990760263,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "c4w1TqcSi0",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "train language model agents with iterative ranking and selection",
+        "start": 486,
+        "end": 684,
+        "quote": " At its core, Optima employs an iterative generate, rank, select, and train paradigm, incorporating a reward function that balances task performance, token efficiency, and communication readability.",
+        "score": 0.8747058477094143,
+        "tests": [
+          {
+            "term": "agents",
+            "relaxed": "train language model with iterative ranking and selection",
+            "score": 0.9822012976324055,
+            "gain": 0.1074954499229912
+          },
+          {
+            "term": "selection",
+            "relaxed": "train language model agents with iterative ranking and",
+            "score": 0.009190994782286396,
+            "gain": -0.8655148529271279
+          }
+        ]
+      },
+      {
+        "requirement": "reward task performance token efficiency and readability scored by human panels",
+        "start": 486,
+        "end": 684,
+        "quote": " At its core, Optima employs an iterative generate, rank, select, and train paradigm, incorporating a reward function that balances task performance, token efficiency, and communication readability.",
+        "score": 0.00828780029737997,
+        "tests": [
+          {
+            "term": "scored",
+            "relaxed": "reward task performance token efficiency and readability by human panels",
+            "score": 0.011039729614636586,
+            "gain": 0.002751929317256617
+          },
+          {
+            "term": "human",
+            "relaxed": "reward task performance token efficiency and readability scored by panels",
+            "score": 0.056909065154028916,
+            "gain": 0.048621264856648944
+          },
+          {
+            "term": "panels",
+            "relaxed": "reward task performance token efficiency and readability scored by human",
+            "score": 0.7507202816528251,
+            "gain": 0.7424324813554452
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yThwhNCaZN",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine graph structure with bidirectional language modeling",
+        "start": 611,
+        "end": 1057,
+        "quote": " KG-BiLM incorporates three key components: (i) Bidirectional Knowledge Attention, which removes the causal mask to enable full interaction among all tokens and entities; (ii) Knowledge-Masked Prediction, which encourages the model to leverage both local semantic contexts and global graph connectivity; and (iii) Contrastive Graph Semantic Aggregation, which preserves KG structure via contrastive alignment of sampled sub-graph representations.",
+        "score": 0.8333143170869224,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "graph structure with bidirectional language modeling",
+            "score": 0.006345473761798428,
+            "gain": -0.826968843325124
+          }
+        ]
+      },
+      {
+        "requirement": "remove the causal mask for token and entity interaction",
+        "start": 611,
+        "end": 1057,
+        "quote": " KG-BiLM incorporates three key components: (i) Bidirectional Knowledge Attention, which removes the causal mask to enable full interaction among all tokens and entities; (ii) Knowledge-Masked Prediction, which encourages the model to leverage both local semantic contexts and global graph connectivity; and (iii) Contrastive Graph Semantic Aggregation, which preserves KG structure via contrastive alignment of sampled sub-graph representations.",
+        "score": 0.9673108754330164,
+        "tests": [
+          {
+            "term": "remove",
+            "relaxed": "the causal mask for token and entity interaction",
+            "score": 0.04249974032711523,
+            "gain": -0.9248111351059012
+          },
+          {
+            "term": "entity",
+            "relaxed": "remove the causal mask for token and interaction",
+            "score": 0.9435180956359288,
+            "gain": -0.023792779797087604
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yThwhNCaZN",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "combine graph structure with bidirectional language modeling",
+        "start": 611,
+        "end": 1057,
+        "quote": " KG-BiLM incorporates three key components: (i) Bidirectional Knowledge Attention, which removes the causal mask to enable full interaction among all tokens and entities; (ii) Knowledge-Masked Prediction, which encourages the model to leverage both local semantic contexts and global graph connectivity; and (iii) Contrastive Graph Semantic Aggregation, which preserves KG structure via contrastive alignment of sampled sub-graph representations.",
+        "score": 0.8333143170869224,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "graph structure with bidirectional language modeling",
+            "score": 0.006345473761798428,
+            "gain": -0.826968843325124
+          }
+        ]
+      },
+      {
+        "requirement": "remove the causal mask only during the last training epoch",
+        "start": 611,
+        "end": 1057,
+        "quote": " KG-BiLM incorporates three key components: (i) Bidirectional Knowledge Attention, which removes the causal mask to enable full interaction among all tokens and entities; (ii) Knowledge-Masked Prediction, which encourages the model to leverage both local semantic contexts and global graph connectivity; and (iii) Contrastive Graph Semantic Aggregation, which preserves KG structure via contrastive alignment of sampled sub-graph representations.",
+        "score": 6.980160509870135e-05,
+        "tests": [
+          {
+            "term": "remove",
+            "relaxed": "the causal mask only during the last training epoch",
+            "score": 0.00013555675261804436,
+            "gain": 6.575514751934301e-05
+          },
+          {
+            "term": "only",
+            "relaxed": "remove the causal mask during the last training epoch",
+            "score": 0.00028197123884590725,
+            "gain": 0.0002121696337472059
+          },
+          {
+            "term": "during",
+            "relaxed": "remove the causal mask only the last training epoch",
+            "score": 0.0001179252305269457,
+            "gain": 4.812362542824435e-05
+          },
+          {
+            "term": "last",
+            "relaxed": "remove the causal mask only during the training epoch",
+            "score": 0.0002492228271382595,
+            "gain": 0.00017942122203955813
+          },
+          {
+            "term": "training",
+            "relaxed": "remove the causal mask only during the last epoch",
+            "score": 4.5294863287724005e-05,
+            "gain": -2.4506741810977342e-05
+          },
+          {
+            "term": "epoch",
+            "relaxed": "remove the causal mask only during the last training",
+            "score": 6.877112253864844e-05,
+            "gain": -1.0304825600529065e-06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NGKQoaqLpo",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "study new knowledge using 1320 text samples",
+        "start": 450,
+        "end": 831,
+        "quote": " To systematically study this phenomenon, we introduce \"Outlandish,\" a carefully curated dataset of 1320 diverse text samples designed to probe how new knowledge permeates through an LLM's existing knowledge base. Using this dataset, we show that the degree of priming after learning new information can be predicted by measuring the token probability of key words before training.",
+        "score": 0.9892682373403334,
+        "tests": []
+      },
+      {
+        "requirement": "predict priming from pretraining keyword probabilities",
+        "start": 450,
+        "end": 831,
+        "quote": " To systematically study this phenomenon, we introduce \"Outlandish,\" a carefully curated dataset of 1320 diverse text samples designed to probe how new knowledge permeates through an LLM's existing knowledge base. Using this dataset, we show that the degree of priming after learning new information can be predicted by measuring the token probability of key words before training.",
+        "score": 0.9908054887633535,
+        "tests": [
+          {
+            "term": "pretraining",
+            "relaxed": "predict priming from keyword probabilities",
+            "score": 0.982759017854567,
+            "gain": -0.008046470908786518
+          },
+          {
+            "term": "keyword",
+            "relaxed": "predict priming from pretraining probabilities",
+            "score": 0.9684797450735423,
+            "gain": -0.022325743689811217
+          },
+          {
+            "term": "probabilities",
+            "relaxed": "predict priming from pretraining keyword",
+            "score": 0.6839214606272331,
+            "gain": -0.30688402813612037
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NGKQoaqLpo",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "study new knowledge using 1320 text samples",
+        "start": 450,
+        "end": 831,
+        "quote": " To systematically study this phenomenon, we introduce \"Outlandish,\" a carefully curated dataset of 1320 diverse text samples designed to probe how new knowledge permeates through an LLM's existing knowledge base. Using this dataset, we show that the degree of priming after learning new information can be predicted by measuring the token probability of key words before training.",
+        "score": 0.9892682373403334,
+        "tests": []
+      },
+      {
+        "requirement": "predict priming from temperature-calibrated pretraining keyword probabilities",
+        "start": 450,
+        "end": 831,
+        "quote": " To systematically study this phenomenon, we introduce \"Outlandish,\" a carefully curated dataset of 1320 diverse text samples designed to probe how new knowledge permeates through an LLM's existing knowledge base. Using this dataset, we show that the degree of priming after learning new information can be predicted by measuring the token probability of key words before training.",
+        "score": 0.7951972805486455,
+        "tests": [
+          {
+            "term": "temperature-calibrated",
+            "relaxed": "predict priming from pretraining keyword probabilities",
+            "score": 0.9908054887633535,
+            "gain": 0.19560820821470803
+          },
+          {
+            "term": "pretraining",
+            "relaxed": "predict priming from temperature-calibrated keyword probabilities",
+            "score": 0.9695920184224196,
+            "gain": 0.17439473787377413
+          },
+          {
+            "term": "keyword",
+            "relaxed": "predict priming from temperature-calibrated pretraining probabilities",
+            "score": 0.003064425628173035,
+            "gain": -0.7921328549204725
+          },
+          {
+            "term": "probabilities",
+            "relaxed": "predict priming from temperature-calibrated pretraining keyword",
+            "score": 0.00035137111006616566,
+            "gain": -0.7948459094385794
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wh3p37VYm2",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "study delayed generalization in modular arithmetic",
+        "start": 185,
+        "end": 381,
+        "quote": " We show that embeddings are central to grokking: introducing them into MLPs induces delayed generalization in modular arithmetic tasks, whereas MLPs without embeddings can generalize immediately.",
+        "score": 0.9787667554605398,
+        "tests": []
+      },
+      {
+        "requirement": "show that adding embeddings induces grokking in MLPs",
+        "start": 185,
+        "end": 381,
+        "quote": " We show that embeddings are central to grokking: introducing them into MLPs induces delayed generalization in modular arithmetic tasks, whereas MLPs without embeddings can generalize immediately.",
+        "score": 0.9925629778836784,
+        "tests": [
+          {
+            "term": "adding",
+            "relaxed": "show that embeddings induces grokking in MLPs",
+            "score": 0.981651778502909,
+            "gain": -0.010911199380769454
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wh3p37VYm2",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "study delayed generalization in modular arithmetic",
+        "start": 185,
+        "end": 381,
+        "quote": " We show that embeddings are central to grokking: introducing them into MLPs induces delayed generalization in modular arithmetic tasks, whereas MLPs without embeddings can generalize immediately.",
+        "score": 0.9787667554605398,
+        "tests": []
+      },
+      {
+        "requirement": "show that adding frozen random embeddings induces grokking in MLPs",
+        "start": 185,
+        "end": 381,
+        "quote": " We show that embeddings are central to grokking: introducing them into MLPs induces delayed generalization in modular arithmetic tasks, whereas MLPs without embeddings can generalize immediately.",
+        "score": 0.00030249862405798547,
+        "tests": [
+          {
+            "term": "adding",
+            "relaxed": "show that frozen random embeddings induces grokking in MLPs",
+            "score": 0.001763353616636466,
+            "gain": 0.0014608549925784805
+          },
+          {
+            "term": "frozen",
+            "relaxed": "show that adding random embeddings induces grokking in MLPs",
+            "score": 0.875972142727969,
+            "gain": 0.875669644103911
+          },
+          {
+            "term": "random",
+            "relaxed": "show that adding frozen embeddings induces grokking in MLPs",
+            "score": 0.7319028736885992,
+            "gain": 0.7316003750645412
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bwhLqFjsxd",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "adapt models to individual decision styles using limited data",
+        "start": 570,
+        "end": 919,
+        "quote": " In this work, we introduce Maia4All, a model designed to learn and adapt to individual decision-making styles efficiently, even with limited data. Maia4All achieves this by leveraging a two-stage fine-tuning method to bridge population and individual-level models and uses a meta-network to initialize and refine these embeddings with minimal data.",
+        "score": 0.9763147227780037,
+        "tests": [
+          {
+            "term": "decision",
+            "relaxed": "adapt models to individual styles using limited data",
+            "score": 0.987195062907208,
+            "gain": 0.010880340129204358
+          }
+        ]
+      },
+      {
+        "requirement": "use a meta-network to initialize and refine embeddings",
+        "start": 570,
+        "end": 919,
+        "quote": " In this work, we introduce Maia4All, a model designed to learn and adapt to individual decision-making styles efficiently, even with limited data. Maia4All achieves this by leveraging a two-stage fine-tuning method to bridge population and individual-level models and uses a meta-network to initialize and refine these embeddings with minimal data.",
+        "score": 0.9954110993283121,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "HH4KWP8RP5",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "improve exploration in generative flow networks",
+        "start": 158,
+        "end": 552,
+        "quote": " We introduce Sibling Augmented Generative Flow Networks (SA-GFN), a novel framework designed to enhance exploration and training efficiency of Generative Flow Networks (GFlowNets). SA-GFN uses a decoupled dual network architecture, comprising of a main Behavior Network and an exploratory Sibling Network, to enable a diverse exploration of the underlying distribution using intrinsic rewards.",
+        "score": 0.9900863565867102,
+        "tests": [
+          {
+            "term": "improve",
+            "relaxed": "exploration in generative flow networks",
+            "score": 0.7007656265407542,
+            "gain": -0.28932073004595593
+          }
+        ]
+      },
+      {
+        "requirement": "combine a behavior network with an exploratory sibling network",
+        "start": 158,
+        "end": 552,
+        "quote": " We introduce Sibling Augmented Generative Flow Networks (SA-GFN), a novel framework designed to enhance exploration and training efficiency of Generative Flow Networks (GFlowNets). SA-GFN uses a decoupled dual network architecture, comprising of a main Behavior Network and an exploratory Sibling Network, to enable a diverse exploration of the underlying distribution using intrinsic rewards.",
+        "score": 0.9967818962525181,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "a behavior network with an exploratory sibling network",
+            "score": 0.9253418011493451,
+            "gain": -0.07144009510317306
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5iUUorHeM3",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "group circuit questions into unit tests",
+        "start": 594,
+        "end": 987,
+        "quote": " To evaluate the robustness of LLMs on our dataset, we introduced a unique feature that enables unit-test-like evaluation by grouping questions into unit tests. In this case, GPT-4o can only pass 27.45\\% of the unit tests, highlighting that the most advanced LLMs still struggle with understanding circuits, which requires multi-level reasoning, particularly when involving circuit topologies.",
+        "score": 0.9686318897992773,
+        "tests": []
+      },
+      {
+        "requirement": "report GPT-4o passing 27.45 percent of the tests",
+        "start": 594,
+        "end": 987,
+        "quote": " To evaluate the robustness of LLMs on our dataset, we introduced a unique feature that enables unit-test-like evaluation by grouping questions into unit tests. In this case, GPT-4o can only pass 27.45\\% of the unit tests, highlighting that the most advanced LLMs still struggle with understanding circuits, which requires multi-level reasoning, particularly when involving circuit topologies.",
+        "score": 0.9889012789567226,
+        "tests": [
+          {
+            "term": "percent",
+            "relaxed": "report GPT-4o passing 27.45 of the tests",
+            "score": 0.9922671083611895,
+            "gain": 0.0033658294044668358
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5iUUorHeM3",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "group circuit questions into unit tests",
+        "start": 594,
+        "end": 987,
+        "quote": " To evaluate the robustness of LLMs on our dataset, we introduced a unique feature that enables unit-test-like evaluation by grouping questions into unit tests. In this case, GPT-4o can only pass 27.45\\% of the unit tests, highlighting that the most advanced LLMs still struggle with understanding circuits, which requires multi-level reasoning, particularly when involving circuit topologies.",
+        "score": 0.9686318897992773,
+        "tests": []
+      },
+      {
+        "requirement": "report GPT-4o passing 27.45 percent under a fixed five-shot protocol",
+        "start": 594,
+        "end": 987,
+        "quote": " To evaluate the robustness of LLMs on our dataset, we introduced a unique feature that enables unit-test-like evaluation by grouping questions into unit tests. In this case, GPT-4o can only pass 27.45\\% of the unit tests, highlighting that the most advanced LLMs still struggle with understanding circuits, which requires multi-level reasoning, particularly when involving circuit topologies.",
+        "score": 0.004340150968536365,
+        "tests": [
+          {
+            "term": "percent",
+            "relaxed": "report GPT-4o passing 27.45 under a fixed five-shot protocol",
+            "score": 0.0009596513227557165,
+            "gain": -0.0033804996457806485
+          },
+          {
+            "term": "under",
+            "relaxed": "report GPT-4o passing 27.45 percent a fixed five-shot protocol",
+            "score": 0.05366293276546201,
+            "gain": 0.04932278179692565
+          },
+          {
+            "term": "fixed",
+            "relaxed": "report GPT-4o passing 27.45 percent under a five-shot protocol",
+            "score": 0.005113900271970625,
+            "gain": 0.0007737493034342601
+          },
+          {
+            "term": "five-shot",
+            "relaxed": "report GPT-4o passing 27.45 percent under a fixed protocol",
+            "score": 0.9417463909084077,
+            "gain": 0.9374062399398714
+          },
+          {
+            "term": "protocol",
+            "relaxed": "report GPT-4o passing 27.45 percent under a fixed five-shot",
+            "score": 0.003351758882963954,
+            "gain": -0.000988392085572411
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BQgAToASdX",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "simplify training data attribution",
+        "start": 339,
+        "end": 544,
+        "quote": " To address this challenge, we introduce the Generalized Group Data Attribution (GGDA) framework, which computationally simplifies DA by attributing to groups of training points instead of individual ones.",
+        "score": 0.9332036781608225,
+        "tests": [
+          {
+            "term": "simplify",
+            "relaxed": "training data attribution",
+            "score": 0.6936404104639818,
+            "gain": -0.23956326769684066
+          }
+        ]
+      },
+      {
+        "requirement": "attribute influence to groups of training examples",
+        "start": 339,
+        "end": 544,
+        "quote": " To address this challenge, we introduce the Generalized Group Data Attribution (GGDA) framework, which computationally simplifies DA by attributing to groups of training points instead of individual ones.",
+        "score": 0.9776778975104295,
+        "tests": [
+          {
+            "term": "attribute",
+            "relaxed": "influence to groups of training examples",
+            "score": 0.9024756742141615,
+            "gain": -0.07520222329626802
+          },
+          {
+            "term": "examples",
+            "relaxed": "attribute influence to groups of training",
+            "score": 0.9726282069183724,
+            "gain": -0.005049690592057177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BQgAToASdX",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "simplify training data attribution",
+        "start": 339,
+        "end": 544,
+        "quote": " To address this challenge, we introduce the Generalized Group Data Attribution (GGDA) framework, which computationally simplifies DA by attributing to groups of training points instead of individual ones.",
+        "score": 0.9332036781608225,
+        "tests": [
+          {
+            "term": "simplify",
+            "relaxed": "training data attribution",
+            "score": 0.6936404104639818,
+            "gain": -0.23956326769684066
+          }
+        ]
+      },
+      {
+        "requirement": "attribute influence to groups formed by spectral clustering",
+        "start": 339,
+        "end": 544,
+        "quote": " To address this challenge, we introduce the Generalized Group Data Attribution (GGDA) framework, which computationally simplifies DA by attributing to groups of training points instead of individual ones.",
+        "score": 0.0008349987481807086,
+        "tests": [
+          {
+            "term": "attribute",
+            "relaxed": "influence to groups formed by spectral clustering",
+            "score": 0.0025108211462044785,
+            "gain": 0.00167582239802377
+          },
+          {
+            "term": "formed",
+            "relaxed": "attribute influence to groups by spectral clustering",
+            "score": 0.0004449253723872101,
+            "gain": -0.0003900733757934985
+          },
+          {
+            "term": "spectral",
+            "relaxed": "attribute influence to groups formed by clustering",
+            "score": 0.012440255016523084,
+            "gain": 0.011605256268342376
+          },
+          {
+            "term": "clustering",
+            "relaxed": "attribute influence to groups formed by spectral",
+            "score": 0.46257292168729913,
+            "gain": 0.4617379229391184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moqBBpMZ8w",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "encode context for insertion-based decoding",
+        "start": 504,
+        "end": 876,
+        "quote": " We scale InsNeXt from 154M up to as large as 0.6B parameters with context window of 4096 by combining sentence-level training and document-level training to better encode the context and bring out the benefits of insertion-based models to encode bi-directional contexts. In addition, we propose a novel context encoding mechanism specialized for insertion-based decoding.",
+        "score": 0.9294627582570876,
+        "tests": []
+      },
+      {
+        "requirement": "sparsely re-encode context bidirectionally at inference",
+        "start": 775,
+        "end": 1135,
+        "quote": " In addition, we propose a novel context encoding mechanism specialized for insertion-based decoding. The inference-time mechanism sparsely introduces bidirectional re-encoding of context, thus effectively leverages the models' bidirectional context reception while preserving the same level of computational efficiency as conventional autoregressive decoding.",
+        "score": 0.984223142246279,
+        "tests": [
+          {
+            "term": "re-encode",
+            "relaxed": "sparsely context bidirectionally at inference",
+            "score": 0.9650608617240447,
+            "gain": -0.019162280522234343
+          },
+          {
+            "term": "bidirectionally",
+            "relaxed": "sparsely re-encode context at inference",
+            "score": 0.9879654858383373,
+            "gain": 0.0037423435920582726
+          },
+          {
+            "term": "inference",
+            "relaxed": "sparsely re-encode context bidirectionally at",
+            "score": 0.9788829513170718,
+            "gain": -0.005340190929207234
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moqBBpMZ8w",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "encode context for insertion-based decoding",
+        "start": 504,
+        "end": 876,
+        "quote": " We scale InsNeXt from 154M up to as large as 0.6B parameters with context window of 4096 by combining sentence-level training and document-level training to better encode the context and bring out the benefits of insertion-based models to encode bi-directional contexts. In addition, we propose a novel context encoding mechanism specialized for insertion-based decoding.",
+        "score": 0.9294627582570876,
+        "tests": []
+      },
+      {
+        "requirement": "re-encode context bidirectionally every eight insertions",
+        "start": 504,
+        "end": 876,
+        "quote": " We scale InsNeXt from 154M up to as large as 0.6B parameters with context window of 4096 by combining sentence-level training and document-level training to better encode the context and bring out the benefits of insertion-based models to encode bi-directional contexts. In addition, we propose a novel context encoding mechanism specialized for insertion-based decoding.",
+        "score": 0.00030971083668040973,
+        "tests": [
+          {
+            "term": "re-encode",
+            "relaxed": "context bidirectionally every eight insertions",
+            "score": 0.003018363648529126,
+            "gain": 0.002708652811848716
+          },
+          {
+            "term": "bidirectionally",
+            "relaxed": "re-encode context every eight insertions",
+            "score": 0.0002109447848232136,
+            "gain": -9.876605185719613e-05
+          },
+          {
+            "term": "every",
+            "relaxed": "re-encode context bidirectionally eight insertions",
+            "score": 0.004757259566649186,
+            "gain": 0.004447548729968776
+          },
+          {
+            "term": "eight",
+            "relaxed": "re-encode context bidirectionally every insertions",
+            "score": 0.04925860038566989,
+            "gain": 0.04894888954898948
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FZURCro04D",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "align language models to two reasoning styles",
+        "start": 358,
+        "end": 756,
+        "quote": " To bridge this gap, we curate a dataset of 2K examples, each with valid responses from both reasoning styles, and explicitly align LLMs with System 1 and System 2 reasoning. Evaluations across diverse reasoning benchmarks reveal an accuracy-efficiency trade-off: System 2-aligned models excel in arithmetic and symbolic reasoning, while System 1-aligned models perform better in commonsense tasks.",
+        "score": 0.9840713864364965,
+        "tests": [
+          {
+            "term": "two",
+            "relaxed": "align language models to reasoning styles",
+            "score": 0.9639033663783513,
+            "gain": -0.02016802005814522
+          }
+        ]
+      },
+      {
+        "requirement": "curate 2000 examples with responses in both styles",
+        "start": 358,
+        "end": 756,
+        "quote": " To bridge this gap, we curate a dataset of 2K examples, each with valid responses from both reasoning styles, and explicitly align LLMs with System 1 and System 2 reasoning. Evaluations across diverse reasoning benchmarks reveal an accuracy-efficiency trade-off: System 2-aligned models excel in arithmetic and symbolic reasoning, while System 1-aligned models perform better in commonsense tasks.",
+        "score": 0.11053409041771158,
+        "tests": [
+          {
+            "term": "2000",
+            "relaxed": "curate examples with responses in both styles",
+            "score": 0.990019101685904,
+            "gain": 0.8794850112681925
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FZURCro04D",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "align language models to two reasoning styles",
+        "start": 358,
+        "end": 756,
+        "quote": " To bridge this gap, we curate a dataset of 2K examples, each with valid responses from both reasoning styles, and explicitly align LLMs with System 1 and System 2 reasoning. Evaluations across diverse reasoning benchmarks reveal an accuracy-efficiency trade-off: System 2-aligned models excel in arithmetic and symbolic reasoning, while System 1-aligned models perform better in commonsense tasks.",
+        "score": 0.9840713864364965,
+        "tests": [
+          {
+            "term": "two",
+            "relaxed": "align language models to reasoning styles",
+            "score": 0.9639033663783513,
+            "gain": -0.02016802005814522
+          }
+        ]
+      },
+      {
+        "requirement": "curate 2000 examples with responses matched for length in both styles",
+        "start": 358,
+        "end": 756,
+        "quote": " To bridge this gap, we curate a dataset of 2K examples, each with valid responses from both reasoning styles, and explicitly align LLMs with System 1 and System 2 reasoning. Evaluations across diverse reasoning benchmarks reveal an accuracy-efficiency trade-off: System 2-aligned models excel in arithmetic and symbolic reasoning, while System 1-aligned models perform better in commonsense tasks.",
+        "score": 0.08614129756247275,
+        "tests": [
+          {
+            "term": "2000",
+            "relaxed": "curate examples with responses matched for length in both styles",
+            "score": 0.060959341326021606,
+            "gain": -0.02518195623645115
+          },
+          {
+            "term": "matched",
+            "relaxed": "curate 2000 examples with responses for length in both styles",
+            "score": 0.017899176893385122,
+            "gain": -0.06824212066908764
+          },
+          {
+            "term": "length",
+            "relaxed": "curate 2000 examples with responses matched for in both styles",
+            "score": 0.1345316848609364,
+            "gain": 0.048390387298463636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ac0TVbBLBh",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn mechanical equations of motion from positions",
+        "start": 0,
+        "end": 172,
+        "quote": "We introduce a data-driven method for learning the equations of motion of mechanical systems directly from position measurements, without requiring access to velocity data.",
+        "score": 0.929485720958773,
+        "tests": []
+      },
+      {
+        "requirement": "learn without requiring velocity measurements",
+        "start": 0,
+        "end": 172,
+        "quote": "We introduce a data-driven method for learning the equations of motion of mechanical systems directly from position measurements, without requiring access to velocity data.",
+        "score": 0.9838524177255872,
+        "tests": []
+      }
+    ]
+  },
+  {
+    "id": "ac0TVbBLBh",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn mechanical equations of motion from positions",
+        "start": 0,
+        "end": 172,
+        "quote": "We introduce a data-driven method for learning the equations of motion of mechanical systems directly from position measurements, without requiring access to velocity data.",
+        "score": 0.929485720958773,
+        "tests": []
+      },
+      {
+        "requirement": "learn without velocity measurements under quantified sensor bias",
+        "start": 0,
+        "end": 172,
+        "quote": "We introduce a data-driven method for learning the equations of motion of mechanical systems directly from position measurements, without requiring access to velocity data.",
+        "score": 0.007763195656286865,
+        "tests": [
+          {
+            "term": "under",
+            "relaxed": "learn without velocity measurements quantified sensor bias",
+            "score": 0.005690449887903537,
+            "gain": -0.0020727457683833274
+          },
+          {
+            "term": "quantified",
+            "relaxed": "learn without velocity measurements under sensor bias",
+            "score": 0.012516364231446413,
+            "gain": 0.004753168575159548
+          },
+          {
+            "term": "sensor",
+            "relaxed": "learn without velocity measurements under quantified bias",
+            "score": 0.018430713017973912,
+            "gain": 0.010667517361687046
+          },
+          {
+            "term": "bias",
+            "relaxed": "learn without velocity measurements under quantified sensor",
+            "score": 0.1366032109326475,
+            "gain": 0.12884001527636063
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NI8AUSAc4i",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "compress transformer KV caches without retraining",
+        "start": 746,
+        "end": 1143,
+        "quote": " We propose a low-rank approximation of KV weight matrices, allowing for plug-in integration with existing transformer-based LLMs without model retraining. To effectively compress KV cache at the weight level, we adjust for layerwise sensitivity and introduce a progressive compression strategy, which is supported by our theoretical analysis on how compression errors accumulate in deep networks.",
+        "score": 0.9592230231669868,
+        "tests": [
+          {
+            "term": "transformer",
+            "relaxed": "compress KV caches without retraining",
+            "score": 0.9871283882093711,
+            "gain": 0.027905365042384278
+          },
+          {
+            "term": "caches",
+            "relaxed": "compress transformer KV without retraining",
+            "score": 0.9454692949226574,
+            "gain": -0.01375372824432941
+          }
+        ]
+      },
+      {
+        "requirement": "apply low-rank approximation to KV weight matrices",
+        "start": 746,
+        "end": 1143,
+        "quote": " We propose a low-rank approximation of KV weight matrices, allowing for plug-in integration with existing transformer-based LLMs without model retraining. To effectively compress KV cache at the weight level, we adjust for layerwise sensitivity and introduce a progressive compression strategy, which is supported by our theoretical analysis on how compression errors accumulate in deep networks.",
+        "score": 0.9957501717532201,
+        "tests": [
+          {
+            "term": "apply",
+            "relaxed": "low-rank approximation to KV weight matrices",
+            "score": 0.9911135365772986,
+            "gain": -0.0046366351759215
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NI8AUSAc4i",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "compress transformer KV caches without retraining",
+        "start": 746,
+        "end": 1143,
+        "quote": " We propose a low-rank approximation of KV weight matrices, allowing for plug-in integration with existing transformer-based LLMs without model retraining. To effectively compress KV cache at the weight level, we adjust for layerwise sensitivity and introduce a progressive compression strategy, which is supported by our theoretical analysis on how compression errors accumulate in deep networks.",
+        "score": 0.9592230231669868,
+        "tests": [
+          {
+            "term": "transformer",
+            "relaxed": "compress KV caches without retraining",
+            "score": 0.9871283882093711,
+            "gain": 0.027905365042384278
+          },
+          {
+            "term": "caches",
+            "relaxed": "compress transformer KV without retraining",
+            "score": 0.9454692949226574,
+            "gain": -0.01375372824432941
+          }
+        ]
+      },
+      {
+        "requirement": "apply nonnegative low-rank approximation to KV weight matrices",
+        "start": 746,
+        "end": 1143,
+        "quote": " We propose a low-rank approximation of KV weight matrices, allowing for plug-in integration with existing transformer-based LLMs without model retraining. To effectively compress KV cache at the weight level, we adjust for layerwise sensitivity and introduce a progressive compression strategy, which is supported by our theoretical analysis on how compression errors accumulate in deep networks.",
+        "score": 0.00103794808900064,
+        "tests": [
+          {
+            "term": "apply",
+            "relaxed": "nonnegative low-rank approximation to KV weight matrices",
+            "score": 0.01268090183282523,
+            "gain": 0.01164295374382459
+          },
+          {
+            "term": "nonnegative",
+            "relaxed": "apply low-rank approximation to KV weight matrices",
+            "score": 0.9957501717532201,
+            "gain": 0.9947122236642195
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esYrEndGsr",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "scale influence function computations for diffusion models",
+        "start": 840,
+        "end": 1029,
+        "quote": " To ensure scalability of the Hessian computations in influence functions, we use a K-FAC approximation based on generalised Gauss-Newton matrices specifically tailored to diffusion models.",
+        "score": 0.9876994993245568,
+        "tests": [
+          {
+            "term": "scale",
+            "relaxed": "influence function computations for diffusion models",
+            "score": 0.8683078772218387,
+            "gain": -0.11939162210271814
+          }
+        ]
+      },
+      {
+        "requirement": "use K-FAC with generalized Gauss-Newton matrices",
+        "start": 840,
+        "end": 1029,
+        "quote": " To ensure scalability of the Hessian computations in influence functions, we use a K-FAC approximation based on generalised Gauss-Newton matrices specifically tailored to diffusion models.",
+        "score": 0.9909510118014024,
+        "tests": [
+          {
+            "term": "generalized",
+            "relaxed": "use K-FAC with Gauss-Newton matrices",
+            "score": 0.9848968817665971,
+            "gain": -0.006054130034805372
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "esYrEndGsr",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "scale influence function computations for diffusion models",
+        "start": 840,
+        "end": 1029,
+        "quote": " To ensure scalability of the Hessian computations in influence functions, we use a K-FAC approximation based on generalised Gauss-Newton matrices specifically tailored to diffusion models.",
+        "score": 0.9876994993245568,
+        "tests": [
+          {
+            "term": "scale",
+            "relaxed": "influence function computations for diffusion models",
+            "score": 0.8683078772218387,
+            "gain": -0.11939162210271814
+          }
+        ]
+      },
+      {
+        "requirement": "use low-precision K-FAC with generalized Gauss-Newton matrices",
+        "start": 840,
+        "end": 1029,
+        "quote": " To ensure scalability of the Hessian computations in influence functions, we use a K-FAC approximation based on generalised Gauss-Newton matrices specifically tailored to diffusion models.",
+        "score": 0.10611868303115463,
+        "tests": [
+          {
+            "term": "low-precision",
+            "relaxed": "use K-FAC with generalized Gauss-Newton matrices",
+            "score": 0.9909510118014024,
+            "gain": 0.8848323287702478
+          },
+          {
+            "term": "generalized",
+            "relaxed": "use low-precision K-FAC with Gauss-Newton matrices",
+            "score": 0.8436551396681623,
+            "gain": 0.7375364566370077
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "XvHQnCywxN",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "enhance domain awareness in CLIP encoders",
+        "start": 1244,
+        "end": 1395,
+        "quote": " CLIP-DCA identifies and enhances domain awareness within CLIP's encoders using a separate domain head and synthetically generated diverse domain data.",
+        "score": 0.9930197814439982,
+        "tests": [
+          {
+            "term": "enhance",
+            "relaxed": "domain awareness in CLIP encoders",
+            "score": 0.9552866830840756,
+            "gain": -0.03773309835992256
+          }
+        ]
+      },
+      {
+        "requirement": "combine a separate domain head with synthetic domain data",
+        "start": 1244,
+        "end": 1395,
+        "quote": " CLIP-DCA identifies and enhances domain awareness within CLIP's encoders using a separate domain head and synthetically generated diverse domain data.",
+        "score": 0.9935131642730705,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "a separate domain head with synthetic domain data",
+            "score": 0.992032162686036,
+            "gain": -0.0014810015870344584
+          },
+          {
+            "term": "synthetic",
+            "relaxed": "combine a separate domain head with domain data",
+            "score": 0.9905559383418489,
+            "gain": -0.0029572259312216076
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "XvHQnCywxN",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "enhance domain awareness in CLIP encoders",
+        "start": 1244,
+        "end": 1395,
+        "quote": " CLIP-DCA identifies and enhances domain awareness within CLIP's encoders using a separate domain head and synthetically generated diverse domain data.",
+        "score": 0.9930197814439982,
+        "tests": [
+          {
+            "term": "enhance",
+            "relaxed": "domain awareness in CLIP encoders",
+            "score": 0.9552866830840756,
+            "gain": -0.03773309835992256
+          }
+        ]
+      },
+      {
+        "requirement": "combine a separate domain head with class-balanced synthetic domain data",
+        "start": 1244,
+        "end": 1395,
+        "quote": " CLIP-DCA identifies and enhances domain awareness within CLIP's encoders using a separate domain head and synthetically generated diverse domain data.",
+        "score": 0.9804774639177753,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "a separate domain head with class-balanced synthetic domain data",
+            "score": 0.964115844603708,
+            "gain": -0.01636161931406732
+          },
+          {
+            "term": "class-balanced",
+            "relaxed": "combine a separate domain head with synthetic domain data",
+            "score": 0.9935131642730705,
+            "gain": 0.01303570035529511
+          },
+          {
+            "term": "synthetic",
+            "relaxed": "combine a separate domain head with class-balanced domain data",
+            "score": 0.9758848939134743,
+            "gain": -0.004592570004301022
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FQbkBcpcvA",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "formulate classification as a one-step decision process",
+        "start": 322,
+        "end": 696,
+        "quote": " Our approach frames classification as a one-step Markov Decision Process (MDP), where input samples serve as states, class labels as actions, and a fully observable reward model is derived from ground-truth labels. From this formulation, we derive Expected Policy Gradient (EPG), a gradient-based method that directly minimizes the 0-1 loss (i.e., misclassification error).",
+        "score": 0.9887162551879977,
+        "tests": [
+          {
+            "term": "formulate",
+            "relaxed": "classification as a one-step decision process",
+            "score": 0.9696489191075743,
+            "gain": -0.019067336080423325
+          }
+        ]
+      },
+      {
+        "requirement": "directly minimize misclassification error with expected policy gradients",
+        "start": 322,
+        "end": 696,
+        "quote": " Our approach frames classification as a one-step Markov Decision Process (MDP), where input samples serve as states, class labels as actions, and a fully observable reward model is derived from ground-truth labels. From this formulation, we derive Expected Policy Gradient (EPG), a gradient-based method that directly minimizes the 0-1 loss (i.e., misclassification error).",
+        "score": 0.9620170261369225,
+        "tests": [
+          {
+            "term": "minimize",
+            "relaxed": "directly misclassification error with expected policy gradients",
+            "score": 0.1007919228794418,
+            "gain": -0.8612251032574807
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FQbkBcpcvA",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "formulate classification as a one-step decision process",
+        "start": 322,
+        "end": 696,
+        "quote": " Our approach frames classification as a one-step Markov Decision Process (MDP), where input samples serve as states, class labels as actions, and a fully observable reward model is derived from ground-truth labels. From this formulation, we derive Expected Policy Gradient (EPG), a gradient-based method that directly minimizes the 0-1 loss (i.e., misclassification error).",
+        "score": 0.9887162551879977,
+        "tests": [
+          {
+            "term": "formulate",
+            "relaxed": "classification as a one-step decision process",
+            "score": 0.9696489191075743,
+            "gain": -0.019067336080423325
+          }
+        ]
+      },
+      {
+        "requirement": "directly minimize class-weighted misclassification error with expected policy gradients",
+        "start": 322,
+        "end": 696,
+        "quote": " Our approach frames classification as a one-step Markov Decision Process (MDP), where input samples serve as states, class labels as actions, and a fully observable reward model is derived from ground-truth labels. From this formulation, we derive Expected Policy Gradient (EPG), a gradient-based method that directly minimizes the 0-1 loss (i.e., misclassification error).",
+        "score": 0.9848276089767364,
+        "tests": [
+          {
+            "term": "minimize",
+            "relaxed": "directly class-weighted misclassification error with expected policy gradients",
+            "score": 0.518629709070945,
+            "gain": -0.4661978999057914
+          },
+          {
+            "term": "class-weighted",
+            "relaxed": "directly minimize misclassification error with expected policy gradients",
+            "score": 0.9620170261369225,
+            "gain": -0.022810582839813853
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5EuAMDMPRK",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "use teacher completions for preference optimization",
+        "start": 606,
+        "end": 776,
+        "quote": " Additionally, we present POROver, a strategy to use preference optimization methods in order to reduce overrefusal, via employing a superior teacher model's completions.",
+        "score": 0.9862731931039993,
+        "tests": []
+      },
+      {
+        "requirement": "reduce overrefusal with an ensemble of stronger teachers",
+        "start": 606,
+        "end": 776,
+        "quote": " Additionally, we present POROver, a strategy to use preference optimization methods in order to reduce overrefusal, via employing a superior teacher model's completions.",
+        "score": 0.01371411220196846,
+        "tests": [
+          {
+            "term": "ensemble",
+            "relaxed": "reduce overrefusal with an of stronger teachers",
+            "score": 0.9791903730010404,
+            "gain": 0.9654762607990719
+          },
+          {
+            "term": "stronger",
+            "relaxed": "reduce overrefusal with an ensemble of teachers",
+            "score": 0.9484571954148385,
+            "gain": 0.93474308321287
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rxUz2DaulF",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "generate intermediate annotations using estimated Q values",
+        "start": 506,
+        "end": 776,
+        "quote": " To address this, we propose Q\\*Agent, leveraging an estimated Q value to generate intermediate annotations for open language agents. By introducing a reasoning tree and performing process reward modeling, Q\\*Agent provides effective intermediate guidance for each step.",
+        "score": 0.9783492824188065,
+        "tests": [
+          {
+            "term": "values",
+            "relaxed": "generate intermediate annotations using estimated Q",
+            "score": 0.9823375415038019,
+            "gain": 0.003988259084995449
+          }
+        ]
+      },
+      {
+        "requirement": "combine a reasoning tree and process reward modeling",
+        "start": 506,
+        "end": 776,
+        "quote": " To address this, we propose Q\\*Agent, leveraging an estimated Q value to generate intermediate annotations for open language agents. By introducing a reasoning tree and performing process reward modeling, Q\\*Agent provides effective intermediate guidance for each step.",
+        "score": 0.99518153771495,
+        "tests": [
+          {
+            "term": "combine",
+            "relaxed": "a reasoning tree and process reward modeling",
+            "score": 0.9926349061107588,
+            "gain": -0.0025466316041912185
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "XLCqhdaMpy",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn a distribution over robot policies using diffusion",
+        "start": 639,
+        "end": 949,
+        "quote": " Thus, it is common practice to run these models at high inference frequency, subject to robot computational constraints. To address these limitations, we propose Latent Weight Diffusion (LWD), a method that uses diffusion to learn a distribution over policies for robotic tasks, rather than over trajectories.",
+        "score": 0.9837776031605026,
+        "tests": []
+      },
+      {
+        "requirement": "decode latent trajectory representations into policies with a hypernetwork",
+        "start": 760,
+        "end": 1075,
+        "quote": " To address these limitations, we propose Latent Weight Diffusion (LWD), a method that uses diffusion to learn a distribution over policies for robotic tasks, rather than over trajectories. Our approach encodes demonstration trajectories into a latent space and then decodes them into policies using a hypernetwork.",
+        "score": 0.9913109883098727,
+        "tests": [
+          {
+            "term": "decode",
+            "relaxed": "latent trajectory representations into policies with a hypernetwork",
+            "score": 0.9649880536872232,
+            "gain": -0.026322934622649563
+          },
+          {
+            "term": "representations",
+            "relaxed": "decode latent trajectory into policies with a hypernetwork",
+            "score": 0.9701423705416297,
+            "gain": -0.02116861776824308
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "XLCqhdaMpy",
+    "truth": false,
+    "old": {
+      "conflict": false,
+      "decision": false,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "learn a distribution over robot policies using diffusion",
+        "start": 639,
+        "end": 949,
+        "quote": " Thus, it is common practice to run these models at high inference frequency, subject to robot computational constraints. To address these limitations, we propose Latent Weight Diffusion (LWD), a method that uses diffusion to learn a distribution over policies for robotic tasks, rather than over trajectories.",
+        "score": 0.9837776031605026,
+        "tests": []
+      },
+      {
+        "requirement": "decode latent trajectory representations into policies with a frozen hypernetwork",
+        "start": 760,
+        "end": 1075,
+        "quote": " To address these limitations, we propose Latent Weight Diffusion (LWD), a method that uses diffusion to learn a distribution over policies for robotic tasks, rather than over trajectories. Our approach encodes demonstration trajectories into a latent space and then decodes them into policies using a hypernetwork.",
+        "score": 0.9869204112908323,
+        "tests": [
+          {
+            "term": "decode",
+            "relaxed": "latent trajectory representations into policies with a frozen hypernetwork",
+            "score": 0.9758388688217154,
+            "gain": -0.011081542469116856
+          },
+          {
+            "term": "representations",
+            "relaxed": "decode latent trajectory into policies with a frozen hypernetwork",
+            "score": 0.9822890223260974,
+            "gain": -0.004631388964734917
+          },
+          {
+            "term": "frozen",
+            "relaxed": "decode latent trajectory representations into policies with a hypernetwork",
+            "score": 0.9913109883098727,
+            "gain": 0.0043905770190404425
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "YcbE2K3i2E",
+    "truth": true,
+    "old": {
+      "conflict": false,
+      "decision": true,
+      "tokens": 0
+    },
+    "audit": [
+      {
+        "requirement": "select nonredundant patch tubes automatically",
+        "start": 1064,
+        "end": 1561,
+        "quote": " The salient features of SaTran include: 1) an automatic patch tube selection mechanism which ignores spatiotemporally redundant patches; 2) exploitation of spatial correlation between pixels by the processing of patch tubes and handling of their temporal redundancy using tube masking; 3) two-fold handling of redundancy and distributed application of VideoMAE enables space and time efficient processing of large size SITS; and 4) learning end task agnostic representation of entire time series.",
+        "score": 0.9779857999535982,
+        "tests": [
+          {
+            "term": "select",
+            "relaxed": "nonredundant patch tubes automatically",
+            "score": 0.44687055213202354,
+            "gain": -0.5311152478215747
+          },
+          {
+            "term": "nonredundant",
+            "relaxed": "select patch tubes automatically",
+            "score": 0.9720291947847698,
+            "gain": -0.005956605168828455
+          },
+          {
+            "term": "automatically",
+            "relaxed": "select nonredundant patch tubes",
+            "score": 0.9860877246617421,
+            "gain": 0.00810192470814386
+          }
+        ]
+      },
+      {
+        "requirement": "handle temporal redundancy through tube masking",
+        "start": 1064,
+        "end": 1561,
+        "quote": " The salient features of SaTran include: 1) an automatic patch tube selection mechanism which ignores spatiotemporally redundant patches; 2) exploitation of spatial correlation between pixels by the processing of patch tubes and handling of their temporal redundancy using tube masking; 3) two-fold handling of redundancy and distributed application of VideoMAE enables space and time efficient processing of large size SITS; and 4) learning end task agnostic representation of entire time series.",
+        "score": 0.982244002946565,
+        "tests": [
+          {
+            "term": "handle",
+            "relaxed": "temporal redundancy through tube masking",
+            "score": 0.8267971829595773,
+            "gain": -0.15544681998698773
+          }
+        ]
+      }
+    ]
+  }
+]

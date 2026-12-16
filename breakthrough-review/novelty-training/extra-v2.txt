@@ -1,0 +1,20 @@
+compare peak memory against static allocation
+use confidence from a separately trained and calibrated model
+validate on a later time window of exactly one month
+compare accents on studio-recorded clean speech
+use structured abstracts from preregistered studies as evidence
+predict future citation links in chronological order
+measure mobile runtime on multiple operating systems
+retain unverified statements with a visible uncertainty label
+keep encrypted preference memory across sessions
+randomly split examples within each credit risk stratum
+translate manuals from English to regional Spanish dialects
+retrieve examples using BM25 lexical matching
+hold occupation and age fixed during name substitution
+report class-conditional expected calibration error
+test navigation in a photorealistic simulator
+use temperature-scaled teacher output logits
+assess agreement with hierarchical topic labels
+use confidence-weighted majority voting over final answers
+train with paired recordings from bilingual speakers
+verify plan feasibility with an independently trained vision model

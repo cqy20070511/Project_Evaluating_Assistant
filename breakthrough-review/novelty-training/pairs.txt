@@ -1,0 +1,20 @@
+1 1 2|put trainable activations on network edges|represent each weight with a spline|represent each weight with a Fourier series
+7 3 4|contrast Vision-RWKV with ViT for image classification|handle high resolution without windows|handle high resolution with shifted windows
+10 2 3|study nonsense text assembled from valid symbols by diffusion|probe local generation bias experimentally|correct local generation bias with an extra training loss
+11 5 6|study reward hacking during inference|consider both Best-of-n and Soft Best-of-n|compare Soft Best-of-n against reinforcement learning during training
+14 3 4|ground GUI references in screen coordinates|operate directly on pixels from vision alone|combine visual grounding and HTML to execute actions
+18 3 4|evaluate language models on regional knowledge|build questions from local examinations|build questions by translating a single English exam
+19 3 4|arrange several language model agents in layers|send every previous layer answer to each next agent|send only the highest scoring previous answer to each next agent
+23 3 3|benchmark agents with real Apple APIs|provide human annotated action sequences|provide action sequences obtained solely by model generation
+27 4 4|benchmark many-shot pattern reasoning|infer function outputs from example pairs|infer symbolic source code instead of function outputs
+30 4 5|curate a multimodal geometry dataset|use text-only models in curation|use vision-only encoders in curation
+32 4 5|develop retrieval for calibrated decisions|evaluate accuracy and calibration|evaluate calibration and retrieval latency
+35 3 4|estimate whether restarting an answer will help|predict before generation finishes without an external reward model|use a separate reward model during generation
+36 4 5|use cascading sub-caches for long context|keep the cache size fixed|grow cache capacity in proportion to context length
+38 3 5|combine pruning and quantization for expert models|apply mixed precision before loading|adapt quantization precision on each generated token
+39 4 6|combine human and AI judgments|select experts for complementary knowledge|select experts by agreement with AI predictions
+40 5 6|allocate cache budgets adaptively across layers|score tokens using their modality|score all tokens without regard to modality
+42 3 4|modify LRU for conversational cache allocation|give priority to conversations with high latency|prioritize conversations by highest request frequency
+46 4 4|build targeted code repair examples from error reports|insert checkpoint errors into open source programs|insert errors exclusively into code synthesized from scratch
+49 3 4|analyze learning rates under intermediate reasoning supervision|derive both upper and lower bounds|verify the bounds experimentally on language models
+50 5 7|translate logical constituents sequentially|compare formula semantics with a SAT solver|compare formula semantics using human preference votes

@@ -1,0 +1,885 @@
+{
+  "scope": "仅判断所给摘要是否支持全部条件。负例包含相反证据或证据不足，不推断论文全文及全球新颖性。",
+  "design": "每篇构造两条主张，分别由 shared + covered 和 shared + missing 构成。基于摘要合成，未经独立领域专家盲标。样本按可构造明确的正例与困难负例目的性抽取，未使用待测模型预测筛选。",
+  "indexing": "行号、句号与字符位置从零开始。字符为 Unicode 码点，右端不含。raw_quote 对应原始摘要，quote 对应空白符压成单个空格后的摘要。句子划分使用 sent.py。",
+  "exclusions": {
+    "prior_group_count": 136,
+    "prior_innoeval_ids": 116,
+    "old_synthetic_topics": 20
+  },
+  "corpus": "external-data/innoeval/conference_points.jsonl",
+  "corpus_sha256": "8b8e8602aa5b1cd056f64b980d3d657af621d783c84bf0a351733939bbc9935f",
+  "holdout_sha256": "bb285c196b3b8706be07f19e17936ac5f51ddca8eff170702fee22f201f28fa0",
+  "paper_count": 28,
+  "case_count": 56,
+  "records": [
+    {
+      "index": 3,
+      "group": "0pLCDJVVRD",
+      "title": "A Percolation Model of Emergence: Analyzing Transformers Trained on a Formal Language",
+      "category": "先后顺序",
+      "shared": "study emergence in Transformers using a context-sensitive formal language",
+      "covered": "observe sudden gains on narrower tasks once grammar and context-sensitive regularities are learned",
+      "missing": "observe sudden gains on narrower tasks before grammar and context-sensitive regularities are learned",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "We empirically investigate this definition by proposing an experimental system grounded in a context-sensitive formal language, and find that Transformers trained to perform tasks on top of strings from this language indeed exhibit emergent capabilities.",
+          "raw_start": 660,
+          "raw_end": 914,
+          "quote": "We empirically investigate this definition by proposing an experimental system grounded in a context-sensitive formal language, and find that Transformers trained to perform tasks on top of strings from this language indeed exhibit emergent capabilities.",
+          "start": 660,
+          "end": 914
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "Specifically, we show that once the language's underlying grammar and context-sensitivity inducing regularities are learned by the model, performance on narrower tasks suddenly begins to improve.",
+          "raw_start": 915,
+          "raw_end": 1110,
+          "quote": "Specifically, we show that once the language's underlying grammar and context-sensitivity inducing regularities are learned by the model, performance on narrower tasks suddenly begins to improve.",
+          "start": 915,
+          "end": 1110
+        }
+      ],
+      "positive_basis": "论文观察到 Transformer 掌握语法和上下文敏感规律后，较窄任务的表现才开始突然改善。",
+      "negative_gap": "将 once 改为 before 颠倒了摘要明确给出的先后关系。"
+    },
+    {
+      "index": 4,
+      "group": "pqOjj90Vwp",
+      "title": "Towards a Complete Logical Framework for GNN Expressiveness",
+      "category": "附加方法",
+      "shared": "identify logical formulas equivalent to arbitrary GNN architectures",
+      "covered": "analyze multiple GNN classes as case studies in a unified framework",
+      "missing": "analyze multiple GNN classes as case studies in a unified probabilistic framework",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "We propose a framework for identifying the equivalent logical formulas for arbitrary GNN architectures, which not only explains existing models, but also provides inspiration for future research.",
+          "raw_start": 581,
+          "raw_end": 776,
+          "quote": "We propose a framework for identifying the equivalent logical formulas for arbitrary GNN architectures, which not only explains existing models, but also provides inspiration for future research.",
+          "start": 581,
+          "end": 776
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "As case studies, we analyze multiple classes of prominent GNNs within this framework, unifying different subareas of the field.",
+          "raw_start": 777,
+          "raw_end": 904,
+          "quote": "As case studies, we analyze multiple classes of prominent GNNs within this framework, unifying different subareas of the field.",
+          "start": 777,
+          "end": 904
+        }
+      ],
+      "positive_basis": "框架寻找任意 GNN 架构的等价逻辑公式，并在多个 GNN 类别上开展统一分析。",
+      "negative_gap": "摘要没有说明这个统一框架具备概率建模机制。"
+    },
+    {
+      "index": 15,
+      "group": "R1hIXdST22",
+      "title": "Towards General-Purpose Model-Free Reinforcement Learning",
+      "category": "精确程度",
+      "shared": "use model-based representations in a model-free RL algorithm",
+      "covered": "approximately linearize the value function and use one hyperparameter setting across benchmarks",
+      "missing": "exactly linearize the value function and use one hyperparameter setting across benchmarks",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "To achieve this, we leverage model-based representations that approximately linearize the value function, taking advantage of the denser task objectives used by model-based RL while avoiding the costs associated with planning or simulated trajectories.",
+          "raw_start": 572,
+          "raw_end": 824,
+          "quote": "To achieve this, we leverage model-based representations that approximately linearize the value function, taking advantage of the denser task objectives used by model-based RL while avoiding the costs associated with planning or simulated trajectories.",
+          "start": 572,
+          "end": 824
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "We evaluate our algorithm, MR.Q, on a variety of common RL benchmarks with a single set of hyperparameters and show a competitive performance against domain-specific and general baselines, providing a concrete step towards building general-purpose model-free deep RL algorithms.",
+          "raw_start": 825,
+          "raw_end": 1103,
+          "quote": "We evaluate our algorithm, MR.Q, on a variety of common RL benchmarks with a single set of hyperparameters and show a competitive performance against domain-specific and general baselines, providing a concrete step towards building general-purpose model-free deep RL algorithms.",
+          "start": 825,
+          "end": 1103
+        }
+      ],
+      "positive_basis": "方法以基于模型的表征近似线性化价值函数，并跨基准使用一套超参数。",
+      "negative_gap": "近似线性化不保证精确线性化。"
+    },
+    {
+      "index": 17,
+      "group": "853SwC2dMZ",
+      "title": "Understanding LLM Behaviors via Compression: Data Generation, Knowledge Acquisition and Scaling Laws",
+      "category": "数量替换",
+      "shared": "introduce a hierarchical Syntax-Knowledge model of data generation",
+      "covered": "interpret LLM compression as two-part coding using the Kolmogorov Structure Function",
+      "missing": "interpret LLM compression as three-part coding using the Kolmogorov Structure Function",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "By leveraging the Kolmogorov Structure Function and interpreting LLM compression as a two-part coding process, we offer a detailed view of how LLMs acquire and store information across increasing model and data scales -- from pervasive syntactic patterns to progressively rarer knowledge elements.",
+          "raw_start": 455,
+          "raw_end": 752,
+          "quote": "By leveraging the Kolmogorov Structure Function and interpreting LLM compression as a two-part coding process, we offer a detailed view of how LLMs acquire and store information across increasing model and data scales -- from pervasive syntactic patterns to progressively rarer knowledge elements.",
+          "start": 455,
+          "end": 752
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "Motivated by this theoretical perspective and natural assumptions inspired by Heap’s and Zipf’s laws, we introduce a simplified yet representative hierarchical data-generation framework called the Syntax-Knowledge model.",
+          "raw_start": 753,
+          "raw_end": 973,
+          "quote": "Motivated by this theoretical perspective and natural assumptions inspired by Heap’s and Zipf’s laws, we introduce a simplified yet representative hierarchical data-generation framework called the Syntax-Knowledge model.",
+          "start": 753,
+          "end": 973
+        }
+      ],
+      "positive_basis": "以 Kolmogorov 结构函数解释两段式压缩，并提出分层的 Syntax-Knowledge 数据生成模型。",
+      "negative_gap": "摘要明确使用 two-part，没有给出三段式方法。"
+    },
+    {
+      "index": 21,
+      "group": "L14sqcrUC3",
+      "title": "TabReD: Analyzing Pitfalls and Filling the Gaps in Tabular Deep Learning Benchmarks",
+      "category": "数量范围",
+      "shared": "introduce TabReD for evaluating tabular learning methods",
+      "covered": "reassess models on eight industry-grade datasets",
+      "missing": "reassess models on eight industry-grade datasets from eight distinct industries",
+      "evidence": [
+        {
+          "sentence_index": 9,
+          "raw_quote": "To this end, we introduce TabReD -- a collection of eight industry-grade tabular datasets.",
+          "raw_start": 1204,
+          "raw_end": 1294,
+          "quote": "To this end, we introduce TabReD -- a collection of eight industry-grade tabular datasets.",
+          "start": 1203,
+          "end": 1293
+        },
+        {
+          "sentence_index": 10,
+          "raw_quote": "We reassess a large number of tabular ML models and techniques on TabReD.",
+          "raw_start": 1296,
+          "raw_end": 1369,
+          "quote": "We reassess a large number of tabular ML models and techniques on TabReD.",
+          "start": 1294,
+          "end": 1367
+        }
+      ],
+      "positive_basis": "TabReD 包含八个工业级表格数据集，作者在其上重新评估模型。",
+      "negative_gap": "数据集数为八，无法推得八个互异的行业。"
+    },
+    {
+      "index": 25,
+      "group": "OCxhcqUtDf",
+      "title": "HOTA: Hamiltonian framework for Optimal Transport Advection",
+      "category": "额外约束",
+      "shared": "solve a dual dynamic optimal transport problem using Kantorovich potentials",
+      "covered": "handle non-smooth costs without explicit density modeling",
+      "missing": "handle non-smooth costs without explicit density modeling or gradients",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "We present Hamiltonian Optimal Transport Advection (HOTA), a Hamilton–Jacobi–Bellman based method that tackles the dual dynamical OT problem explicitly through Kantorovich potentials, enabling efficient and scalable trajectory optimization.",
+          "raw_start": 333,
+          "raw_end": 573,
+          "quote": "We present Hamiltonian Optimal Transport Advection (HOTA), a Hamilton–Jacobi–Bellman based method that tackles the dual dynamical OT problem explicitly through Kantorovich potentials, enabling efficient and scalable trajectory optimization.",
+          "start": 332,
+          "end": 572
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "Our approach effectively evades the need for explicit density modeling, performing even when the cost functionals are non-smooth.",
+          "raw_start": 575,
+          "raw_end": 704,
+          "quote": "Our approach effectively evades the need for explicit density modeling, performing even when the cost functionals are non-smooth.",
+          "start": 573,
+          "end": 702
+        }
+      ],
+      "positive_basis": "HOTA 用 Kantorovich 势处理对偶动态最优传输，方法在非光滑代价下也无需显式密度建模。",
+      "negative_gap": "非光滑代价与免密度建模都不能证明完全不使用梯度。"
+    },
+    {
+      "index": 28,
+      "group": "bd8kppxyB3",
+      "title": "Revisiting Glorot Initialization for Long-Range Linear Recurrences",
+      "category": "数值边界",
+      "shared": "propose a dimension-aware rescaling of Glorot initialization",
+      "covered": "shift the spectral radius slightly below one to avoid rapid signal explosion",
+      "missing": "shift the spectral radius to exactly one to avoid rapid signal explosion",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "Our theoretical analysis demonstrates that sequences of length $t = O(\\sqrt{n})$, where $n$ is the hidden width, are sufficient to induce instability.",
+          "raw_start": 627,
+          "raw_end": 777,
+          "quote": "Our theoretical analysis demonstrates that sequences of length $t = O(\\sqrt{n})$, where $n$ is the hidden width, are sufficient to induce instability.",
+          "start": 627,
+          "end": 777
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "To address this, we propose a simple, dimension-aware rescaling of Glorot that shifts the spectral radius slightly below one, preventing rapid signal explosion or decay.",
+          "raw_start": 778,
+          "raw_end": 947,
+          "quote": "To address this, we propose a simple, dimension-aware rescaling of Glorot that shifts the spectral radius slightly below one, preventing rapid signal explosion or decay.",
+          "start": 778,
+          "end": 947
+        }
+      ],
+      "positive_basis": "按维度重缩放 Glorot 初始化，使谱半径略低于一以避免信号快速爆炸。",
+      "negative_gap": "略小于一与恰好为一不相符。"
+    },
+    {
+      "index": 31,
+      "group": "8vzMLo8LDN",
+      "title": "Neural Context Flows for Meta-Learning of Dynamical Systems",
+      "category": "覆盖范围",
+      "shared": "compare Neural Context Flow with related adaptation methods",
+      "covered": "achieve state-of-the-art out-of-distribution performance on five of six problems",
+      "missing": "achieve state-of-the-art out-of-distribution performance on all six problems",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "After establishing theoretical guarantees, we empirically test NCF and compare it to related adaptation methods.",
+          "raw_start": 712,
+          "raw_end": 824,
+          "quote": "After establishing theoretical guarantees, we empirically test NCF and compare it to related adaptation methods.",
+          "start": 712,
+          "end": 824
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "Our results show that NCF achieves state-of-the-art Out-of-Distribution performance on 5 out of 6 linear and non-linear benchmark problems.",
+          "raw_start": 825,
+          "raw_end": 964,
+          "quote": "Our results show that NCF achieves state-of-the-art Out-of-Distribution performance on 5 out of 6 linear and non-linear benchmark problems.",
+          "start": 825,
+          "end": 964
+        }
+      ],
+      "positive_basis": "作者比较 NCF 与相关适应方法，六个问题中五个取得领先的分布外表现。",
+      "negative_gap": "不能将五项提升为全部六项。"
+    },
+    {
+      "index": 33,
+      "group": "oCUYc7BzXQ",
+      "title": "Generative Classifiers Avoid Shortcut Solutions",
+      "category": "计数口径",
+      "shared": "evaluate generative classifiers under distribution shift",
+      "covered": "report state-of-the-art results on five image and text benchmarks",
+      "missing": "report state-of-the-art results on five image and five text benchmarks",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "These generative classifiers are simple to train, avoiding the need for specialized augmentations, strong regularization, extra hyperparameters, or knowledge of the specific spurious correlations to avoid.",
+          "raw_start": 430,
+          "raw_end": 635,
+          "quote": "These generative classifiers are simple to train, avoiding the need for specialized augmentations, strong regularization, extra hyperparameters, or knowledge of the specific spurious correlations to avoid.",
+          "start": 430,
+          "end": 635
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "We find that diffusion-based and autoregressive generative classifiers achieve state-of-the-art performance on five standard image and text distribution shift benchmarks and reduce the impact of spurious correlations in realistic applications, such as medical or satellite datasets.",
+          "raw_start": 636,
+          "raw_end": 918,
+          "quote": "We find that diffusion-based and autoregressive generative classifiers achieve state-of-the-art performance on five standard image and text distribution shift benchmarks and reduce the impact of spurious correlations in realistic applications, such as medical or satellite datasets.",
+          "start": 636,
+          "end": 918
+        }
+      ],
+      "positive_basis": "生成式分类器在图像及文本领域合计五个分布偏移基准上取得领先表现。",
+      "negative_gap": "五个混合领域基准不等于各领域五个。"
+    },
+    {
+      "index": 41,
+      "group": "7b2JrzdLhA",
+      "title": "Graph Neural Ricci Flow: Evolving Feature from a Curvature Perspective",
+      "category": "资源维度",
+      "shared": "compute and adjust time-varying curvature in GNRF",
+      "covered": "support different curvature definitions and perform curvature updates in linear time",
+      "missing": "support different curvature definitions and perform curvature updates in linear time and constant space",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "Compared to traditional curvature-based graph learning methods, GNRF is not limited to a specific curvature definition.",
+          "raw_start": 690,
+          "raw_end": 809,
+          "quote": "Compared to traditional curvature-based graph learning methods, GNRF is not limited to a specific curvature definition.",
+          "start": 690,
+          "end": 809
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "It computes and adjusts time-varying curvature efficiently in linear time.",
+          "raw_start": 810,
+          "raw_end": 884,
+          "quote": "It computes and adjusts time-varying curvature efficiently in linear time.",
+          "start": 810,
+          "end": 884
+        }
+      ],
+      "positive_basis": "GNRF 不局限于特定曲率定义，并在线性时间内计算与调整时变曲率。",
+      "negative_gap": "时间复杂度没有提供常量空间复杂度的依据。"
+    },
+    {
+      "index": 44,
+      "group": "wQHyjIZ1SH",
+      "title": "NRGBoost: Energy-Based Generative Boosted Trees",
+      "category": "比较关系",
+      "shared": "introduce an energy-based generative boosting algorithm",
+      "covered": "match GBDT approximately in discriminative performance on multiple real-world tabular datasets",
+      "missing": "consistently outperform GBDT in discriminative performance on multiple real-world tabular datasets",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "As our main contribution we propose an energy-based generative boosting algorithm that is analogous to the second-order boosting implemented in popular libraries like XGBoost.",
+          "raw_start": 443,
+          "raw_end": 618,
+          "quote": "As our main contribution we propose an energy-based generative boosting algorithm that is analogous to the second-order boosting implemented in popular libraries like XGBoost.",
+          "start": 442,
+          "end": 617
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "We show that, despite producing a generative model capable of handling inference tasks over any input variable, our proposed algorithm can achieve similar discriminative performance to GBDT on a number of real world tabular datasets, outperforming alternative generative approaches.",
+          "raw_start": 619,
+          "raw_end": 901,
+          "quote": "We show that, despite producing a generative model capable of handling inference tasks over any input variable, our proposed algorithm can achieve similar discriminative performance to GBDT on a number of real world tabular datasets, outperforming alternative generative approaches.",
+          "start": 618,
+          "end": 900
+        }
+      ],
+      "positive_basis": "能量式生成提升算法在多个真实表格数据集上可达到与 GBDT 相近的判别性能。",
+      "negative_gap": "文中优于其他生成方法的描述不适用于 GBDT，不能推出稳定优于 GBDT。"
+    },
+    {
+      "index": 45,
+      "group": "24wDPGiDzA",
+      "title": "Unified Scaling Laws for Compressed Representations",
+      "category": "指标定义",
+      "shared": "validate scaling laws that compose across compression types",
+      "covered": "predict parameter efficiency using a metric based on Gaussian mean squared error fitting",
+      "missing": "predict parameter efficiency using a metric based on Gaussian mean absolute error fitting",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "Our key contributions include proposing and validating a general scaling law formulation applicable both individually but also composably across compression types.",
+          "raw_start": 738,
+          "raw_end": 901,
+          "quote": "Our key contributions include proposing and validating a general scaling law formulation applicable both individually but also composably across compression types.",
+          "start": 738,
+          "end": 901
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "We demonstrate both theoretically and empirically that a simple metric based on Gaussian mean squared error fitting can robustly predict parameter efficiency across compressed models.",
+          "raw_start": 902,
+          "raw_end": 1085,
+          "quote": "We demonstrate both theoretically and empirically that a simple metric based on Gaussian mean squared error fitting can robustly predict parameter efficiency across compressed models.",
+          "start": 902,
+          "end": 1085
+        }
+      ],
+      "positive_basis": "跨压缩类型可组合的尺度规律使用基于高斯均方误差拟合的指标预测参数效率。",
+      "negative_gap": "均方误差与平均绝对误差是两种不同指标。"
+    },
+    {
+      "index": 48,
+      "group": "B6bE2GC71a",
+      "title": "EvoLM: In Search of Lost Language Model Training Dynamics",
+      "category": "计数口径",
+      "shared": "study language model training across pre-training and post-training stages",
+      "covered": "train over 100 language models from scratch at the 1B and 4B scales combined",
+      "missing": "train over 100 language models from scratch at each of the 1B and 4B scales",
+      "evidence": [
+        {
+          "sentence_index": 1,
+          "raw_quote": "We present EvoLM, a model suite that enables systematic and transparent analysis of LMs' training dynamics across pre-training, continued pre-training, supervised fine-tuning, and reinforcement learning.",
+          "raw_start": 182,
+          "raw_end": 385,
+          "quote": "We present EvoLM, a model suite that enables systematic and transparent analysis of LMs' training dynamics across pre-training, continued pre-training, supervised fine-tuning, and reinforcement learning.",
+          "start": 182,
+          "end": 385
+        },
+        {
+          "sentence_index": 2,
+          "raw_quote": "By training over 100 LMs with 1B and 4B parameters from scratch, we rigorously evaluate both upstream (language modeling) and downstream (problem-solving) reasoning capabilities, including considerations of both in-domain and out-of-domain generalization.",
+          "raw_start": 387,
+          "raw_end": 642,
+          "quote": "By training over 100 LMs with 1B and 4B parameters from scratch, we rigorously evaluate both upstream (language modeling) and downstream (problem-solving) reasoning capabilities, including considerations of both in-domain and out-of-domain generalization.",
+          "start": 386,
+          "end": 641
+        }
+      ],
+      "positive_basis": "研究覆盖预训练和后训练，在 1B 和 4B 两种规模上合计从头训练超过百个模型。",
+      "negative_gap": "合计超过百个不能证明每个规模都超过百个。"
+    },
+    {
+      "index": 55,
+      "group": "56Y2HRjPIp",
+      "title": "Discretization-free Multicalibration through Loss Minimization over Tree Ensembles",
+      "category": "附加约束",
+      "shared": "propose discretization-free multicalibration",
+      "covered": "optimize empirical risk over an ensemble of depth-two decision trees",
+      "missing": "optimize empirical risk over an ensemble of depth-two decision trees with shared split thresholds",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "In this work, we propose a discretization-free multicalibration method that directly optimizes an empirical risk objective over an ensemble of depth-two decision trees.",
+          "raw_start": 592,
+          "raw_end": 760,
+          "quote": "In this work, we propose a discretization-free multicalibration method that directly optimizes an empirical risk objective over an ensemble of depth-two decision trees.",
+          "start": 591,
+          "end": 759
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "Our ERM approach can be implemented using off-the-shelf tree ensemble learning methods such as LightGBM.",
+          "raw_start": 761,
+          "raw_end": 865,
+          "quote": "Our ERM approach can be implemented using off-the-shelf tree ensemble learning methods such as LightGBM.",
+          "start": 760,
+          "end": 864
+        }
+      ],
+      "positive_basis": "免离散化的多重校准方法在深度为二的决策树集成上直接优化经验风险。",
+      "negative_gap": "未交代不同树是否共享分裂阈值。"
+    },
+    {
+      "index": 58,
+      "group": "sXpyn3lAb5",
+      "title": "Accelerating data-driven algorithm selection for combinatorial partitioning problems",
+      "category": "数量归属",
+      "shared": "predict algorithm performance on large instances using smaller subsamples",
+      "covered": "provide size generalization guarantees for three clustering and two max-cut algorithms",
+      "missing": "provide size generalization guarantees for two clustering and three max-cut algorithms",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "We provide the first theoretical foundations for this practice by formalizing the notion of size generalization: predicting an algorithm's performance on a large instance by evaluating it on a smaller, representative instance, subsampled from the original instance.",
+          "raw_start": 619,
+          "raw_end": 884,
+          "quote": "We provide the first theoretical foundations for this practice by formalizing the notion of size generalization: predicting an algorithm's performance on a large instance by evaluating it on a smaller, representative instance, subsampled from the original instance.",
+          "start": 619,
+          "end": 884
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "We provide size generalization guarantees for three widely used clustering algorithms (single-linkage, k-means++, and Gonzalez's k-centers heuristic) and two canonical max-cut algorithms (Goemans-Williamson and Greedy).",
+          "raw_start": 885,
+          "raw_end": 1104,
+          "quote": "We provide size generalization guarantees for three widely used clustering algorithms (single-linkage, k-means++, and Gonzalez's k-centers heuristic) and two canonical max-cut algorithms (Goemans-Williamson and Greedy).",
+          "start": 885,
+          "end": 1104
+        }
+      ],
+      "positive_basis": "从代表性小样本推断大实例上的算法表现，对三种聚类算法和两种最大割算法给出保证。",
+      "negative_gap": "负例保留总数，但交换了聚类与最大割算法各自的数量。"
+    },
+    {
+      "index": 62,
+      "group": "iyFH9KRGBo",
+      "title": "Correlation Dimension of Autoregressive Large Language Models",
+      "category": "精度范围",
+      "shared": "use correlation dimension to detect degeneration in generated text",
+      "covered": "report robustness to model quantization down to four bits",
+      "missing": "report robustness to model quantization down to two bits",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Through extensive experiments, we show that correlation\ndimension (1) reveals three distinct phases during pretraining, (2) reflects\ncontext-dependent complexity, (3) indicates a model's tendency toward\nhallucination, and (4) reliably detects multiple forms of degeneration in\ngenerated text.",
+          "raw_start": 683,
+          "raw_end": 975,
+          "quote": "Through extensive experiments, we show that correlation dimension (1) reveals three distinct phases during pretraining, (2) reflects context-dependent complexity, (3) indicates a model's tendency toward hallucination, and (4) reliably detects multiple forms of degeneration in generated text.",
+          "start": 681,
+          "end": 973
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "The method is computationally efficient, robust to model\nquantization (down to 4-bit precision), broadly applicable across\nautoregressive architectures (e.g., Transformer and Mamba), and provides\nfresh insight into the generative dynamics of LLMs.",
+          "raw_start": 977,
+          "raw_end": 1224,
+          "quote": "The method is computationally efficient, robust to model quantization (down to 4-bit precision), broadly applicable across autoregressive architectures (e.g., Transformer and Mamba), and provides fresh insight into the generative dynamics of LLMs.",
+          "start": 974,
+          "end": 1221
+        }
+      ],
+      "positive_basis": "相关维数可识别文本退化，在低至 4 位量化下仍稳健。",
+      "negative_gap": "摘要未报告进一步降至 2 位的表现。"
+    },
+    {
+      "index": 77,
+      "group": "5YMZfufpfY",
+      "title": "Improving Energy Natural Gradient Descent through Woodbury, Momentum, and Randomization",
+      "category": "时间范围",
+      "shared": "explore randomization to reduce computation for large batch sizes",
+      "covered": "observe faster progress early in training for low-dimensional problems",
+      "missing": "observe faster progress throughout training for low-dimensional problems",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Third, we explore the use of randomized algorithms to further reduce the computational cost in the case of large batch sizes.",
+          "raw_start": 534,
+          "raw_end": 659,
+          "quote": "Third, we explore the use of randomized algorithms to further reduce the computational cost in the case of large batch sizes.",
+          "start": 534,
+          "end": 659
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "We find that randomization accelerates progress in the early stages of training for low-dimensional problems, and we identify key barriers to attaining acceleration in other scenarios.",
+          "raw_start": 660,
+          "raw_end": 844,
+          "quote": "We find that randomization accelerates progress in the early stages of training for low-dimensional problems, and we identify key barriers to attaining acceleration in other scenarios.",
+          "start": 660,
+          "end": 844
+        }
+      ],
+      "positive_basis": "研究探索大批量随机化，并观察到低维问题在训练早期加速。",
+      "negative_gap": "早期观察不提供全训练过程均加速的证据。"
+    },
+    {
+      "index": 86,
+      "group": "BPQMd2gTYI",
+      "title": "Enabling Pareto-Stationarity Exploration in Multi-Objective Reinforcement Learning: A Weighted-Chebyshev Multi-Objective Actor-Critic Approach",
+      "category": "依赖关系",
+      "shared": "derive sample complexity for finding a Pareto-stationary solution",
+      "covered": "provide a bound independent of the number of objectives",
+      "missing": "provide a bound independent of the number of objectives and the preference vector",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "Our proposed \\policy algorithm achieves a sample complexity of $\\tilde{\\mathcal{O}}(\\epsilon^{-2}p^{-2}\\_{\\min})$ in finding an $\\epsilon$-Pareto-stationary solution, where $p_{\\min}$ denotes the minimum entry of a given weight vector $p$ in the WC-scarlarization.",
+          "raw_start": 766,
+          "raw_end": 1030,
+          "quote": "Our proposed \\policy algorithm achieves a sample complexity of $\\tilde{\\mathcal{O}}(\\epsilon^{-2}p^{-2}\\_{\\min})$ in finding an $\\epsilon$-Pareto-stationary solution, where $p_{\\min}$ denotes the minimum entry of a given weight vector $p$ in the WC-scarlarization.",
+          "start": 765,
+          "end": 1029
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "This result not only implies a state-of-the-art sample complexity that is independent of objective number $M$, but also brand-new dependence result in terms of the preference vector $p$.",
+          "raw_start": 1031,
+          "raw_end": 1217,
+          "quote": "This result not only implies a state-of-the-art sample complexity that is independent of objective number $M$, but also brand-new dependence result in terms of the preference vector $p$.",
+          "start": 1030,
+          "end": 1216
+        }
+      ],
+      "positive_basis": "给出寻找近似 Pareto 稳定解的样本复杂度，界不依赖目标数。",
+      "negative_gap": "文中另指出偏好向量影响结果，不能把目标数的独立性推广到偏好向量。"
+    },
+    {
+      "index": 99,
+      "group": "BE6QmLdJqY",
+      "title": "Understanding Representation Dynamics of Diffusion Models via Low-Dimensional Modeling",
+      "category": "机制形式",
+      "shared": "explain unimodal representation dynamics in diffusion models",
+      "covered": "attribute unimodality to the interplay of denoising strength and class confidence across noise scales",
+      "missing": "attribute unimodality to the linear interplay of denoising strength and class confidence across noise scales",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "Leveraging the inherent low-dimensionality structure of image data, we theoretically demonstrate that the unimodal dynamic emerges when the diffusion model successfully captures the underlying data distribution.",
+          "raw_start": 434,
+          "raw_end": 645,
+          "quote": "Leveraging the inherent low-dimensionality structure of image data, we theoretically demonstrate that the unimodal dynamic emerges when the diffusion model successfully captures the underlying data distribution.",
+          "start": 434,
+          "end": 645
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "The unimodality arises from an interplay between denoising strength and class confidence across noise scales.",
+          "raw_start": 646,
+          "raw_end": 755,
+          "quote": "The unimodality arises from an interplay between denoising strength and class confidence across noise scales.",
+          "start": 646,
+          "end": 755
+        }
+      ],
+      "positive_basis": "解释扩散模型表征的单峰动态来自不同噪声尺度下去噪强度与类别置信度的相互作用。",
+      "negative_gap": "相互作用没有被限定或证实为线性。"
+    },
+    {
+      "index": 105,
+      "group": "xEzQCFSfPG",
+      "title": "Grokking and Generalization Collapse: Insights from HTSR theory",
+      "category": "控制变量",
+      "shared": "study grokking on a subset of MNIST",
+      "covered": "train a depth-three width-200 ReLU network under both weight-decay and no-decay regimes",
+      "missing": "train a depth-three width-200 ReLU network under both weight-decay and no-decay regimes with matched weight norms",
+      "evidence": [
+        {
+          "sentence_index": 1,
+          "raw_quote": "In this work, we study grokking using a depth-3, width-200 ReLU MLP trained on a subset of MNIST.",
+          "raw_start": 206,
+          "raw_end": 303,
+          "quote": "In this work, we study grokking using a depth-3, width-200 ReLU MLP trained on a subset of MNIST.",
+          "start": 206,
+          "end": 303
+        },
+        {
+          "sentence_index": 2,
+          "raw_quote": "We investigate it's long-term dynamics under both weight-decay and, critically, no-decay regimes—the latter often characterized by increasing $l^2$ weight norms.",
+          "raw_start": 304,
+          "raw_end": 465,
+          "quote": "We investigate it's long-term dynamics under both weight-decay and, critically, no-decay regimes—the latter often characterized by increasing $l^2$ weight norms.",
+          "start": 304,
+          "end": 465
+        }
+      ],
+      "positive_basis": "在 MNIST 子集上用深度 3、宽度 200 的 ReLU MLP 比较有无权重衰减时的长期动态。",
+      "negative_gap": "研究权重范数的变化并未说明两组范数经过匹配。"
+    },
+    {
+      "index": 107,
+      "group": "iJ4i5HE5ER",
+      "title": "SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward",
+      "category": "匹配条件",
+      "shared": "assign a trustworthiness weight to the thinking reward during training",
+      "covered": "compute this weight by comparing thinking rewards for correct and incorrect responses",
+      "missing": "compute this weight by comparing thinking rewards for length-matched correct and incorrect responses",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "Given that the thinking reward may be unreliable for certain samples due to reward hacking, we propose the Trust-GRPO method, which assigns a trustworthiness weight to the thinking reward during training.",
+          "raw_start": 646,
+          "raw_end": 850,
+          "quote": "Given that the thinking reward may be unreliable for certain samples due to reward hacking, we propose the Trust-GRPO method, which assigns a trustworthiness weight to the thinking reward during training.",
+          "start": 643,
+          "end": 847
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "This weight is computed based on the thinking reward comparison of responses leading to correct answers versus incorrect answers, helping to mitigate the impact of potentially unreliable thinking rewards.",
+          "raw_start": 852,
+          "raw_end": 1056,
+          "quote": "This weight is computed based on the thinking reward comparison of responses leading to correct answers versus incorrect answers, helping to mitigate the impact of potentially unreliable thinking rewards.",
+          "start": 848,
+          "end": 1052
+        }
+      ],
+      "positive_basis": "通过比较产生正确与错误答案的回答的思考奖励，计算训练时的可信度权重。",
+      "negative_gap": "没有提到正确与错误回答之间做了长度匹配。"
+    },
+    {
+      "index": 108,
+      "group": "LMKYd9JHgU",
+      "title": "Towards Anomaly Detection on Text-Attributed Graphs",
+      "category": "共享机制",
+      "shared": "construct an ego graph and a text graph per node",
+      "covered": "devise different local anomaly scoring methods for zero-shot and few-shot settings",
+      "missing": "devise a single shared local anomaly scoring method for zero-shot and few-shot settings",
+      "evidence": [
+        {
+          "sentence_index": 6,
+          "raw_quote": "In the local GAD module, an ego graph and a text graph are constructed for each node.",
+          "raw_start": 921,
+          "raw_end": 1006,
+          "quote": "In the local GAD module, an ego graph and a text graph are constructed for each node.",
+          "start": 921,
+          "end": 1006
+        },
+        {
+          "sentence_index": 7,
+          "raw_quote": "Then, we devise two different methods to compute local anomaly scores based on the difference between the two subgraphs, respectively for the zero-shot settings and the few-shot settings.",
+          "raw_start": 1007,
+          "raw_end": 1194,
+          "quote": "Then, we devise two different methods to compute local anomaly scores based on the difference between the two subgraphs, respectively for the zero-shot settings and the few-shot settings.",
+          "start": 1007,
+          "end": 1194
+        }
+      ],
+      "positive_basis": "为每个节点构造自我图与文本图，在零样本、少样本条件下分别使用不同的局部异常评分方法。",
+      "negative_gap": "摘要直接区分两种方法，未支持两种条件共用一套评分方法。"
+    },
+    {
+      "index": 130,
+      "group": "md9qolJwLl",
+      "title": "From Tokens to Lattices: Emergent Lattice Structures in Language Models",
+      "category": "排除条件",
+      "shared": "construct concept lattices from pretrained masked language models",
+      "covered": "discover latent concepts without relying on human-defined concepts",
+      "missing": "discover latent concepts without relying on human-defined concepts or pretrained models",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "We propose a novel framework for concept lattice construction from pretrained MLMs and investigate the origin of the inductive biases of MLMs in lattice structure learning.",
+          "raw_start": 672,
+          "raw_end": 844,
+          "quote": "We propose a novel framework for concept lattice construction from pretrained MLMs and investigate the origin of the inductive biases of MLMs in lattice structure learning.",
+          "start": 672,
+          "end": 844
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "Our framework differs from previous work because it does not rely on human-defined concepts and allows for discovering \"latent\" concepts that extend beyond human definitions.",
+          "raw_start": 845,
+          "raw_end": 1019,
+          "quote": "Our framework differs from previous work because it does not rely on human-defined concepts and allows for discovering \"latent\" concepts that extend beyond human definitions.",
+          "start": 845,
+          "end": 1019
+        }
+      ],
+      "positive_basis": "用预训练掩码语言模型构建概念格，可在不依赖人工定义概念时发现潜在概念。",
+      "negative_gap": "免人工定义不能推出免预训练模型，该框架明确以预训练模型为基础。"
+    },
+    {
+      "index": 132,
+      "group": "mDvL3wcmms",
+      "title": "Classification-denoising networks",
+      "category": "加权方式",
+      "shared": "evaluate joint classification and denoising on CIFAR-10 and ImageNet",
+      "covered": "combine cross-entropy with denoising score matching integrated over noise levels",
+      "missing": "combine cross-entropy with denoising score matching integrated uniformly over noise levels",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "The training objective is then a combination of cross-entropy loss and denoising score matching loss integrated over noise levels.",
+          "raw_start": 499,
+          "raw_end": 629,
+          "quote": "The training objective is then a combination of cross-entropy loss and denoising score matching loss integrated over noise levels.",
+          "start": 499,
+          "end": 629
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "Numerical experiments on CIFAR-10 and ImageNet show competitive classification and denoising performance compared to reference deep convolutional classifiers/denoisers, and significantly improves efficiency compared to previous joint approaches.",
+          "raw_start": 630,
+          "raw_end": 875,
+          "quote": "Numerical experiments on CIFAR-10 and ImageNet show competitive classification and denoising performance compared to reference deep convolutional classifiers/denoisers, and significantly improves efficiency compared to previous joint approaches.",
+          "start": 630,
+          "end": 875
+        }
+      ],
+      "positive_basis": "作者联合交叉熵与跨噪声水平积分的去噪分数匹配目标，并在 CIFAR-10 和 ImageNet 上测试分类与去噪。",
+      "negative_gap": "给出积分操作不等于证明所有噪声水平均匀加权。"
+    },
+    {
+      "index": 151,
+      "group": "GyOrgWZZKO",
+      "title": "Exponential Dynamic Energy Network for High Capacity Sequence Memory",
+      "category": "关系方向",
+      "shared": "evolve the energy function over multiple timescales in EDEN",
+      "covered": "combine a static energy network with a slowly interacting asymmetric modulatory population",
+      "missing": "combine a static energy network with a slowly interacting symmetric modulatory population",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "We introduce the Exponential Dynamic Energy Network (EDEN), a novel architecture that extends the energy paradigm to temporal domains by evolving the energy function over multiple timescales.",
+          "raw_start": 316,
+          "raw_end": 507,
+          "quote": "We introduce the Exponential Dynamic Energy Network (EDEN), a novel architecture that extends the energy paradigm to temporal domains by evolving the energy function over multiple timescales.",
+          "start": 316,
+          "end": 507
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "EDEN combines a static high-capacity energy network with a slow, asymmetrically interacting modulatory population, enabling robust and controlled memory transitions.",
+          "raw_start": 508,
+          "raw_end": 673,
+          "quote": "EDEN combines a static high-capacity energy network with a slow, asymmetrically interacting modulatory population, enabling robust and controlled memory transitions.",
+          "start": 508,
+          "end": 673
+        }
+      ],
+      "positive_basis": "EDEN 在多时间尺度演化能量函数，并结合静态网络与缓慢、非对称交互的调制群体。",
+      "negative_gap": "调制群体的相互作用明确为非对称，不能替换为对称。"
+    },
+    {
+      "index": 194,
+      "group": "Qr9TjKYzjl",
+      "title": "Small features matter: Robust representation for world models",
+      "category": "表征空间",
+      "shared": "augment DreamerV3 world model training",
+      "covered": "add an auxiliary temporal prediction loss in the embedding space",
+      "missing": "add an auxiliary temporal prediction loss in the pixel space",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "In this work, to encourage the world model to focus on important task related information, we propose an augmentation to the world model training using a temporal prediction loss in the embedding space as an auxiliary loss.",
+          "raw_start": 366,
+          "raw_end": 589,
+          "quote": "In this work, to encourage the world model to focus on important task related information, we propose an augmentation to the world model training using a temporal prediction loss in the embedding space as an auxiliary loss.",
+          "start": 366,
+          "end": 589
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "Building our method on the DreamerV3 architecture, we improve sample efficiency and stability by learning better representation for world model and policy training.",
+          "raw_start": 590,
+          "raw_end": 754,
+          "quote": "Building our method on the DreamerV3 architecture, we improve sample efficiency and stability by learning better representation for world model and policy training.",
+          "start": 590,
+          "end": 754
+        }
+      ],
+      "positive_basis": "方法构建于 DreamerV3，在嵌入空间加入辅助时间预测损失以改进世界模型。",
+      "negative_gap": "像素空间不能代替实验实际使用的嵌入空间。"
+    },
+    {
+      "index": 196,
+      "group": "ZqwyrPXbV9",
+      "title": "Concept Attractors in LLMs and their Applications",
+      "category": "额外时效",
+      "shared": "model language model layers as contractions toward concept-specific attractors",
+      "covered": "use training-free attractor interventions for translation and hallucination reduction",
+      "missing": "use training-free attractor interventions for simultaneous translation and hallucination reduction",
+      "evidence": [
+        {
+          "sentence_index": 1,
+          "raw_quote": "We show that this behavior can be generalized and explained through Iterated Function Systems (IFS), where layers act as contractive mappings toward concept-specific Attractors.",
+          "raw_start": 169,
+          "raw_end": 346,
+          "quote": "We show that this behavior can be generalized and explained through Iterated Function Systems (IFS), where layers act as contractive mappings toward concept-specific Attractors.",
+          "start": 169,
+          "end": 346
+        },
+        {
+          "sentence_index": 2,
+          "raw_quote": "We leverage this insight and develop simple, training-free methods that operate directly on these attractors to solve a wide range of practical tasks, including **language translation**, **hallucination reduction**, **guardrailing**, and **synthetic data generation**.",
+          "raw_start": 347,
+          "raw_end": 615,
+          "quote": "We leverage this insight and develop simple, training-free methods that operate directly on these attractors to solve a wide range of practical tasks, including **language translation**, **hallucination reduction**, **guardrailing**, and **synthetic data generation**.",
+          "start": 347,
+          "end": 615
+        }
+      ],
+      "positive_basis": "将网络层解释为朝概念吸引子收缩的映射，用免训练干预分别处理翻译和减少幻觉等任务。",
+      "negative_gap": "摘要只列出语言翻译和减少幻觉，不支持同声翻译或两项任务同步执行。"
+    },
+    {
+      "index": 197,
+      "group": "XuYd9IK7X4",
+      "title": "COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences",
+      "category": "收敛速率",
+      "shared": "propose COMAL for language model alignment with general preferences",
+      "covered": "prove convergence to an exact Nash policy",
+      "missing": "prove linear convergence to an exact Nash policy",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "We propose a meta-algorithm, **Co**vergent **M**eta **Al**ignment Algorithm (COMAL), for language model alignment with general preferences, inspired by convergent algorithms in game theory.",
+          "raw_start": 656,
+          "raw_end": 845,
+          "quote": "We propose a meta-algorithm, **Co**vergent **M**eta **Al**ignment Algorithm (COMAL), for language model alignment with general preferences, inspired by convergent algorithms in game theory.",
+          "start": 656,
+          "end": 845
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "Theoretically, we prove that our meta-algorithm converges to an exact Nash policy.",
+          "raw_start": 846,
+          "raw_end": 928,
+          "quote": "Theoretically, we prove that our meta-algorithm converges to an exact Nash policy.",
+          "start": 846,
+          "end": 928
+        }
+      ],
+      "positive_basis": "COMAL 处理一般偏好下的语言模型对齐，并证明收敛到精确纳什策略。",
+      "negative_gap": "解的精确性不能推出线性收敛速率。"
+    }
+  ]
+}

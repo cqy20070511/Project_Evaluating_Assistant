@@ -1,0 +1,32 @@
+111 5|combine video guidance with trajectory-level action generation|validate on eight Libero tasks|validate on eight Libero tasks with randomized camera viewpoints
+112 4|integrate linear temporal logic with differentiable simulation|use soft labeling for differentiable rewards and states|use temperature-annealed soft labeling for differentiable rewards and states
+114 2|analyze the conditional score approximation in DPS|compare it to posterior maximization on ImageNet|compare it to posterior maximization on adversarially perturbed ImageNet
+116 3|use reverse distillation across domains|train a separate student per domain|train a separate quantized student per domain
+118 5|find compact low-rank recurrent networks using matching pursuit|fit time-varying dynamics with regression|fit time-varying dynamics with robust Huber regression
+120 2|explain shortcut learning through extent and amplitude bias|link learning priority to feature dimensionality and amplitude|derive a closed-form ranking of features from dimensionality and amplitude
+121 4|train an autoregressive network on selected Markov chain states|generate novel sequences extrapolating along target properties|generate novel sequences with guaranteed extrapolation bounds
+122 2|generate samples with single-step inference|approximate flow trajectories using time-dependent basis functions|approximate flow trajectories using orthogonal time-dependent basis functions
+123 7|evaluate explanations for graph neural networks|measure both instance and model level explanations|measure both instance and model level explanations with human raters
+124 2|aggregate frequency information from STFT windows|combine all windows using hyper-complex algebra|combine all windows using learned sparse hyper-complex operators
+127 2|use implicit neural networks for climate data|compress climate observations into a latent codec|compress climate observations into a lossless latent codec
+128 3|combine prior injection with degradation removal|inject semantic priors before degradation removal|inject semantic priors from text captions before degradation removal
+129 3|learn text embeddings with a WordNet-derived resource|align CLIP embeddings while preserving image-text similarities|align CLIP embeddings while preserving image-text similarities in five languages
+131 1|train language model agents with iterative ranking and selection|reward task performance token efficiency and communication readability|reward task performance token efficiency and readability scored by human panels
+133 2|combine graph structure with bidirectional language modeling|remove the causal mask for token and entity interaction|remove the causal mask only during the last training epoch
+134 2|study new knowledge using 1320 text samples|predict priming from pretraining keyword probabilities|predict priming from temperature-calibrated pretraining keyword probabilities
+136 1|study delayed generalization in modular arithmetic|show that adding embeddings induces grokking in MLPs|show that adding frozen random embeddings induces grokking in MLPs
+137 3|adapt models to individual decision styles using limited data|use a meta-network to initialize and refine embeddings|use a recurrent meta-network to initialize and refine embeddings
+141 1|improve exploration in generative flow networks|combine a behavior network with an exploratory sibling network|combine a behavior network with a sibling network sharing its first layer
+142 4|group circuit questions into unit tests|report GPT-4o passing 27.45 percent of the tests|report GPT-4o passing 27.45 percent under a fixed five-shot protocol
+144 2|simplify training data attribution|attribute influence to groups of training examples|attribute influence to groups formed by spectral clustering
+145 4|encode context for insertion-based decoding|sparsely re-encode context bidirectionally at inference|re-encode context bidirectionally every eight insertions
+146 2|align language models to two reasoning styles|curate 2000 examples with responses in both styles|curate 2000 examples with responses matched for length in both styles
+147 0|learn mechanical equations of motion from positions|learn without requiring velocity measurements|learn without velocity measurements under quantified sensor bias
+149 3|compress transformer KV caches without retraining|apply low-rank approximation to KV weight matrices|apply nonnegative low-rank approximation to KV weight matrices
+150 6|scale influence function computations for diffusion models|use K-FAC with generalized Gauss-Newton matrices|use low-precision K-FAC with generalized Gauss-Newton matrices
+152 7|enhance domain awareness in CLIP encoders|combine a separate domain head with synthetic domain data|combine a separate domain head with class-balanced synthetic domain data
+153 2|formulate classification as a one-step decision process|directly minimize misclassification error with expected policy gradients|directly minimize class-weighted misclassification error with expected policy gradients
+156 4|use teacher completions for preference optimization|reduce overrefusal with a stronger teacher|reduce overrefusal with an ensemble of stronger teachers
+157 4|generate intermediate annotations using estimated Q values|combine a reasoning tree and process reward modeling|combine a binary reasoning tree and process reward modeling
+158 5|learn a distribution over robot policies using diffusion|decode latent trajectory representations into policies with a hypernetwork|decode latent trajectory representations into policies with a frozen hypernetwork
+159 7|select nonredundant patch tubes automatically|handle temporal redundancy through tube masking|handle temporal redundancy through motion-thresholded tube masking

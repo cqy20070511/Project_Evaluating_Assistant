@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.npy binary
+# Frozen evaluation manifests hash the original bytes, including CRLF and BOM.
+breakthrough-review/novelty-training/** -text
+external-data/innoeval/conference_points.jsonl -text

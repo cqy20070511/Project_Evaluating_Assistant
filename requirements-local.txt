@@ -1,0 +1,6 @@
+# Windows x64, CPython 3.9. Used by the local evidence checks only.
+numpy==2.0.2
+onnxruntime==1.19.2
+tokenizers==0.22.2
+nltk==3.9.2
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp39-cp39-win_amd64.whl#sha256=5c37b3c1614655548509d8f61400f55045f7c8aa053d3dea4bb8c94abd74611b

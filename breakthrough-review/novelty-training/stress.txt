@@ -1,0 +1,20 @@
+represent weights with univariate splines|represent weights with monotone univariate splines
+process high-resolution inputs without window operations|process high-resolution inputs without windows on mobile devices
+experimentally trace text hallucinations to local generation bias|experimentally trace text hallucinations to local generation bias across languages
+study reward hacking under both BoN and Soft BoN|study reward hacking under both BoN and Soft BoN with human raters
+perform pixel operations using entirely visual input|perform pixel operations using entirely visual input on multilingual screens
+evaluate regional knowledge using local exams across 44 written languages|evaluate regional knowledge using local exams across 44 written languages with matched item difficulty
+give each agent all previous-layer outputs as auxiliary information|give each agent all previous-layer outputs ordered by confidence
+supply human-annotated action sequences with parameter values|supply human-annotated action sequences with verified execution traces
+predict outputs from example pairs with diverse formats|predict outputs from noisy example pairs with diverse formats
+use text-only language models to curate more than 170K geometry pairs|use text-only language models to curate more than 170K human-verified geometry pairs
+improve both calibration and accuracy across datasets|improve both calibration and accuracy across datasets under distribution shift
+predict whether restarting will help without an external reward model|predict whether restarting will help without an external reward model using calibrated probabilities
+selectively retain relevant tokens in a fixed-size cache|selectively retain relevant tokens in a fixed-size cache with guaranteed recall
+allocate mixed precision using linear programming|allocate mixed precision using integer linear programming
+dynamically select experts for complementary knowledge|dynamically select experts for complementary knowledge under a cost constraint
+apply a modality-aware token scoring policy|apply a learned modality-aware token scoring policy
+prove optimality under a stochastic conversation model|prove optimality under a nonstationary stochastic conversation model
+inject errors from model checkpoints into open-source code|inject errors from model checkpoints into open-source code after deduplication
+characterize upper and lower bounds with CoT information|characterize matching upper and lower bounds with CoT information
+use a SAT solver to compare formula semantics|use a SAT solver to compare formula semantics with certified proof traces

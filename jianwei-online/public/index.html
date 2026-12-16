@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>见微 · 科研提案评测</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body class="locked">
+    <div id="signIn">
+      <div class="intro">
+        <div class="eyebrow">JIANWEI　/　RESEARCH REVIEW</div>
+        <h1>见微 · 提案评测</h1>
+        <p>从研究主张出发，逐项核对先例证据，设计能区分不同解释的实验。</p>
+        <svg viewBox="0 0 480 175" aria-hidden="true">
+          <circle cx="350" cy="68" r="39" fill="#f1bd71" />
+          <path d="M-5 109 Q100 18 210 97 T490 42" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 112 Q100 23 210 100 T490 46" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 115 Q100 28 210 103 T490 50" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 118 Q100 33 210 106 T490 54" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 121 Q100 38 210 109 T490 58" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 124 Q100 43 210 112 T490 62" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 127 Q100 48 210 115 T490 66" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 130 Q100 53 210 118 T490 70" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 133 Q100 58 210 121 T490 74" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 136 Q100 63 210 124 T490 78" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 139 Q100 68 210 127 T490 82" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 142 Q100 73 210 130 T490 86" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 145 Q100 78 210 133 T490 90" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 148 Q100 83 210 136 T490 94" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 151 Q100 88 210 139 T490 98" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 154 Q100 93 210 142 T490 102" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 157 Q100 98 210 145 T490 106" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 160 Q100 103 210 148 T490 110" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 163 Q100 108 210 151 T490 114" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 166 Q100 113 210 154 T490 118" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 169 Q100 118 210 157 T490 122" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 172 Q100 123 210 160 T490 126" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 175 Q100 128 210 163 T490 130" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 178 Q100 133 210 166 T490 134" fill="none" stroke="#28725e" opacity=".72" />
+          <path d="M-5 181 Q100 138 210 169 T490 138" fill="none" stroke="#28725e" opacity=".72" />
+        </svg>
+      </div>
+      <form id="login">
+        <h2>登录工作台</h2>
+        <p class="muted" id="authMessage" role="status">正在检查登录状态…</p>
+        <label
+          >邮箱<input
+            id="email"
+            type="email"
+            required
+            autocomplete="username"
+            placeholder="name@university.edu"
+        /></label>
+        <label>密码<input type="password" id="password" autocomplete="current-password" required /></label>
+        <button class="primary full">登录　→</button>
+        <small>提交后，提案将由 DeepSeek 处理并保存在 Supabase。请勿上传未经授权的材料。</small>
+      </form>
+    </div>
+    <aside>
+      <a class="brand" href="#new"
+        ><svg viewBox="0 0 40 40">
+          <path d="M4 12 20 3l16 9-16 9z" fill="#f4c374" />
+          <path d="M4 20l16 9 16-9M4 28l16 9 16-9" fill="none" stroke="#fff" stroke-width="3" /></svg
+        ><b>见微</b><small>REVIEW</small></a
+      >
+      <nav></nav>
+      <div id="recent"></div>
+      <footer>
+        <div id="health"></div>
+        <small>云端工作台 · 仅限受邀成员</small>
+      </footer>
+    </aside>
+    <main>
+      <header>
+        <span id="crumb"></span>
+        <div class="actions">
+          <small id="identity"></small><button id="logout" class="plain">退出登录</button>
+        </div>
+      </header>
+      <div id="page"></div>
+    </main>
+    <div role="status" id="toast"></div>
+    <dialog id="dialog"></dialog>
+  </body>
+</html>

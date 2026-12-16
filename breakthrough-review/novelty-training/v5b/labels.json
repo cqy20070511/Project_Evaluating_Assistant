@@ -1,0 +1,513 @@
+{
+  "scope": "仅判断所给摘要是否支持全部条件。负例包含相反证据或证据不足，不推断论文全文及全球新颖性。",
+  "design": "每篇构造两条主张，分别由 shared + covered 和 shared + missing 构成。基于摘要合成，未经独立领域专家盲标。样本按可构造明确的正例与困难负例目的性抽取，未使用待测模型预测筛选。",
+  "indexing": "行号、句号与字符位置从零开始。字符为 Unicode 码点，右端不含。raw_quote 对应原始摘要，quote 对应空白符压成单个空格后的摘要。句子划分使用 sent.py。",
+  "exclusions": {
+    "prior_group_count": 164,
+    "prior_innoeval_ids": 144,
+    "old_synthetic_topics": 20
+  },
+  "corpus": "external-data/innoeval/conference_points.jsonl",
+  "corpus_sha256": "8b8e8602aa5b1cd056f64b980d3d657af621d783c84bf0a351733939bbc9935f",
+  "holdout_sha256": "691b4aac0a0e6f6b79baf694b12e8580e95f76463da2b9157c3c423bc5567d48",
+  "paper_count": 16,
+  "case_count": 32,
+  "records": [
+    {
+      "index": 9,
+      "group": "9FDErIfoVE",
+      "title": "Guarantees for Alternating Least Squares in Overparameterized Tensor Decompositions",
+      "category": "初始化分布",
+      "shared": "analyze overparameterized alternating least squares for low-rank third-order tensors",
+      "covered": "prove global convergence with high probability under random initialization",
+      "missing": "prove global convergence with high probability under sparse random initialization",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "Our main result shows that overparameterization provably enables global convergence of ALS: on input a third order $n \\times n \\times n$ tensor with a decomposition of rank $r \\ll n$, ALS overparameterized with rank $k=O(r^2)$ achieves global convergence with high probability under random initialization.",
+          "raw_start": 949,
+          "raw_end": 1254,
+          "quote": "Our main result shows that overparameterization provably enables global convergence of ALS: on input a third order $n \\times n \\times n$ tensor with a decomposition of rank $r \\ll n$, ALS overparameterized with rank $k=O(r^2)$ achieves global convergence with high probability under random initialization.",
+          "start": 946,
+          "end": 1251
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "Moreover our analysis also gives guarantees for the more general low-rank approximation problem.",
+          "raw_start": 1255,
+          "raw_end": 1351,
+          "quote": "Moreover our analysis also gives guarantees for the more general low-rank approximation problem.",
+          "start": 1252,
+          "end": 1348
+        }
+      ],
+      "positive_basis": "在低秩三阶张量上，过参数化交替最小二乘法在随机初始化下以高概率全局收敛。",
+      "negative_gap": "摘要没有证明稀疏随机初始化这一受限分布也满足条件。"
+    },
+    {
+      "index": 16,
+      "group": "IqHeDe2lbl",
+      "title": "Sparse components distinguish visual pathways & their alignment to neural networks",
+      "category": "比较关系",
+      "shared": "introduce Sparse Component Alignment to compare brain and machine representations",
+      "covered": "find standard visual networks better aligned with ventral than with either lateral or dorsal representations",
+      "missing": "find standard visual networks better aligned with ventral than lateral and with lateral than dorsal representations",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Building on this, we introduce Sparse Component Alignment (SCA), a new method for measuring representational alignment between brains and machines that better captures the latent neural tuning of these two visual systems.",
+          "raw_start": 837,
+          "raw_end": 1058,
+          "quote": "Building on this, we introduce Sparse Component Alignment (SCA), a new method for measuring representational alignment between brains and machines that better captures the latent neural tuning of these two visual systems.",
+          "start": 837,
+          "end": 1058
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "We find that standard visual DNNs are more aligned with ventral than either dorsal or lateral representations.",
+          "raw_start": 1059,
+          "raw_end": 1169,
+          "quote": "We find that standard visual DNNs are more aligned with ventral than either dorsal or lateral representations.",
+          "start": 1059,
+          "end": 1169
+        }
+      ],
+      "positive_basis": "作者提出 SCA 比较神经系统与机器表征，标准视觉网络与腹侧的对齐高于外侧或背侧。",
+      "negative_gap": "腹侧分别高于另外两者，不推出外侧还高于背侧。"
+    },
+    {
+      "index": 26,
+      "group": "AoraWUmpLU",
+      "title": "Global Convergence in Neural ODEs: Impact of Activation Functions",
+      "category": "优化方法",
+      "shared": "analyze activation properties in training neural ordinary differential equations",
+      "covered": "establish global convergence under gradient descent in the overparameterized regime",
+      "missing": "establish global convergence under stochastic gradient descent in the overparameterized regime",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Smooth activation functions guarantee globally unique solutions for both forward and backward ODEs, while sufficient nonlinearity is essential for maintaining the spectral properties of the Neural Tangent Kernel (NTK) during training.",
+          "raw_start": 553,
+          "raw_end": 787,
+          "quote": "Smooth activation functions guarantee globally unique solutions for both forward and backward ODEs, while sufficient nonlinearity is essential for maintaining the spectral properties of the Neural Tangent Kernel (NTK) during training.",
+          "start": 553,
+          "end": 787
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "Together, these properties enable us to establish the global convergence of Neural ODEs under gradient descent in overparameterized regimes.",
+          "raw_start": 788,
+          "raw_end": 928,
+          "quote": "Together, these properties enable us to establish the global convergence of Neural ODEs under gradient descent in overparameterized regimes.",
+          "start": 788,
+          "end": 928
+        }
+      ],
+      "positive_basis": "分析激活函数后，作者对过参数化条件下使用梯度下降训练的神经常微分方程建立全局收敛性。",
+      "negative_gap": "摘要的梯度下降结论未扩展到随机梯度下降。"
+    },
+    {
+      "index": 29,
+      "group": "reZKq6hjOZ",
+      "title": "Broadening Target Distributions for Accelerated Diffusion Models via a Novel Analysis Approach",
+      "category": "矩条件",
+      "shared": "broaden the classes of target distributions for accelerated diffusion sampling",
+      "covered": "cover a class whose only moment requirement is a finite second moment",
+      "missing": "cover a class whose only moment requirement is a finite first moment",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "Our first class relies on the smoothness condition posed only to the target density $q_0$, which is far more relaxed than the existing smoothness conditions posed to all $q_t$ along the entire sampling path.",
+          "raw_start": 805,
+          "raw_end": 1012,
+          "quote": "Our first class relies on the smoothness condition posed only to the target density $q_0$, which is far more relaxed than the existing smoothness conditions posed to all $q_t$ along the entire sampling path.",
+          "start": 805,
+          "end": 1012
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "Our second class requires only a finite second moment condition, allowing for a much wider class of target distributions than the existing finite-support condition.",
+          "raw_start": 1013,
+          "raw_end": 1177,
+          "quote": "Our second class requires only a finite second moment condition, allowing for a much wider class of target distributions than the existing finite-support condition.",
+          "start": 1013,
+          "end": 1177
+        }
+      ],
+      "positive_basis": "研究放宽加速扩散采样的目标分布条件，第二类只要求具有有限二阶矩。",
+      "negative_gap": "二阶矩有限蕴含一阶矩有限，但不能把原保证推广至仅有有限一阶矩的全部分布。"
+    },
+    {
+      "index": 37,
+      "group": "sTyrh0LjoH",
+      "title": "Quantitative convergence of trained neural networks to Gaussian processes",
+      "category": "收敛速率",
+      "shared": "quantify the effect of network width on Gaussian approximation error",
+      "covered": "bound the quadratic Wasserstein distance at every training time with polynomial decay in width",
+      "missing": "bound the quadratic Wasserstein distance at every training time with exponential decay in width",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "We provide explicit upper bounds on the quadratic Wasserstein distance between the network output and its Gaussian approximation at any training time $t \\ge 0$, demonstrating polynomial decay with network width.",
+          "raw_start": 347,
+          "raw_end": 558,
+          "quote": "We provide explicit upper bounds on the quadratic Wasserstein distance between the network output and its Gaussian approximation at any training time $t \\ge 0$, demonstrating polynomial decay with network width.",
+          "start": 337,
+          "end": 548
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "Our results quantify how architectural parameters, such as width and input dimension, influence convergence, and how training dynamics affect the approximation error",
+          "raw_start": 564,
+          "raw_end": 729,
+          "quote": "Our results quantify how architectural parameters, such as width and input dimension, influence convergence, and how training dynamics affect the approximation error",
+          "start": 549,
+          "end": 714
+        }
+      ],
+      "positive_basis": "研究给出任意训练时刻网络输出与高斯近似之间二次 Wasserstein 距离的显式上界，并展示了随宽度的多项式衰减。",
+      "negative_gap": "未建立随网络宽度的指数衰减保证。"
+    },
+    {
+      "index": 47,
+      "group": "GySIAKEwtZ",
+      "title": "Geometry of Long-Tailed Representation Learning: Rebalancing Features for Skewed Distributions",
+      "category": "几何约束",
+      "shared": "propose FeatRecon for long-tailed representation learning",
+      "covered": "reshape feature space into symmetric linearly separable class regions",
+      "missing": "reshape feature space into equal-volume symmetric linearly separable class regions",
+      "evidence": [
+        {
+          "sentence_index": 8,
+          "raw_quote": "To address these challenges, we propose a novel long-tailed representation learning method, FeatRecon.",
+          "raw_start": 1042,
+          "raw_end": 1144,
+          "quote": "To address these challenges, we propose a novel long-tailed representation learning method, FeatRecon.",
+          "start": 1042,
+          "end": 1144
+        },
+        {
+          "sentence_index": 9,
+          "raw_quote": "It reconstructs the feature space in order to arrange features from different classes into symmetricial and linearly separable regions.",
+          "raw_start": 1145,
+          "raw_end": 1280,
+          "quote": "It reconstructs the feature space in order to arrange features from different classes into symmetricial and linearly separable regions.",
+          "start": 1145,
+          "end": 1280
+        }
+      ],
+      "positive_basis": "FeatRecon 通过重构特征空间，将不同类别特征安排到对称且线性可分的区域内。",
+      "negative_gap": "对称且可分没有明确保证各区域体积相等。"
+    },
+    {
+      "index": 52,
+      "group": "C7BIQRM57T",
+      "title": "Momentum Multi-Marginal Schrödinger Bridge Matching",
+      "category": "约束对象",
+      "shared": "lift stochastic dynamics to phase space and condition bridges on multiple points",
+      "covered": "learn smooth measure-valued splines under multiple position constraints",
+      "missing": "learn smooth measure-valued splines under multiple position and velocity constraints",
+      "evidence": [
+        {
+          "sentence_index": 3,
+          "raw_quote": "To address these issues, we introduce Momentum Multi-Marginal Schrödinger Bridge Matching (3MSBM), a novel matching framework that learns smooth measure-valued splines for stochastic systems that satisfy multiple positional constraints.",
+          "raw_start": 476,
+          "raw_end": 712,
+          "quote": "To address these issues, we introduce Momentum Multi-Marginal Schrödinger Bridge Matching (3MSBM), a novel matching framework that learns smooth measure-valued splines for stochastic systems that satisfy multiple positional constraints.",
+          "start": 476,
+          "end": 712
+        },
+        {
+          "sentence_index": 4,
+          "raw_quote": "This is achieved by lifting the dynamics to phase space and generalizing stochastic bridges to be conditioned on several points, forming a multi-marginal conditional stochastic optimal control problem.",
+          "raw_start": 713,
+          "raw_end": 914,
+          "quote": "This is achieved by lifting the dynamics to phase space and generalizing stochastic bridges to be conditioned on several points, forming a multi-marginal conditional stochastic optimal control problem.",
+          "start": 713,
+          "end": 914
+        }
+      ],
+      "positive_basis": "多点条件桥借助相空间提升，学习满足多个位置约束的光滑测度值样条。",
+      "negative_gap": "相空间表示不表示同时施加了速度约束。"
+    },
+    {
+      "index": 66,
+      "group": "ed7zI29lRF",
+      "title": "Learning Neural Networks with Distribution Shift: Efficiently Certifiable Guarantees",
+      "category": "网络深度",
+      "shared": "use kernel methods that couple training and test samples under distribution shift",
+      "covered": "give a fully polynomial-time algorithm for sigmoid networks with one hidden layer under bounded hypercontractive training distributions",
+      "missing": "give a fully polynomial-time algorithm for sigmoid networks with two hidden layers under bounded hypercontractive training distributions",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "For training distributions that are bounded and hypercontractive, we give a fully polynomial-time algorithm for TDS learning one hidden-layer networks with sigmoid activations.",
+          "raw_start": 777,
+          "raw_end": 953,
+          "quote": "For training distributions that are bounded and hypercontractive, we give a fully polynomial-time algorithm for TDS learning one hidden-layer networks with sigmoid activations.",
+          "start": 773,
+          "end": 949
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "We achieve this by importing classical kernel methods into the TDS framework using data-dependent feature maps and a type of kernel matrix that couples samples from both train and test distributions.",
+          "raw_start": 954,
+          "raw_end": 1153,
+          "quote": "We achieve this by importing classical kernel methods into the TDS framework using data-dependent feature maps and a type of kernel matrix that couples samples from both train and test distributions.",
+          "start": 950,
+          "end": 1149
+        }
+      ],
+      "positive_basis": "核方法耦合训练与测试样本，作者为有界超可积训练分布下一层隐层的 sigmoid 网络给出完全多项式时间算法。",
+      "negative_gap": "摘要中的具体复杂度保证没有覆盖两层隐层的情形。"
+    },
+    {
+      "index": 87,
+      "group": "v13yQBxhut",
+      "title": "The Logical Expressiveness of Temporal GNNs via Two-Dimensional Product Logics",
+      "category": "逻辑范围",
+      "shared": "compare logical expressiveness across temporal graph neural networks",
+      "covered": "show that global temporal GNNs express only restricted fragments of the product logic",
+      "missing": "show that global temporal GNNs express exactly the same restricted fragment of the product logic as graph-and-time models",
+      "evidence": [
+        {
+          "sentence_index": 5,
+          "raw_quote": "In particular, temporal GNNs that apply static GNNs recursively over time can capture all properties definable in the product logic of (past) propositional temporal logic PTL and the modal logic K.",
+          "raw_start": 830,
+          "raw_end": 1027,
+          "quote": "In particular, temporal GNNs that apply static GNNs recursively over time can capture all properties definable in the product logic of (past) propositional temporal logic PTL and the modal logic K.",
+          "start": 830,
+          "end": 1027
+        },
+        {
+          "sentence_index": 6,
+          "raw_quote": "In contrast, architectures such as graph-and-time TGNNs and global TGNNs can only express restricted fragments of this  logic, where the interaction between temporal and spatial operators is syntactically constrained.",
+          "raw_start": 1028,
+          "raw_end": 1245,
+          "quote": "In contrast, architectures such as graph-and-time TGNNs and global TGNNs can only express restricted fragments of this logic, where the interaction between temporal and spatial operators is syntactically constrained.",
+          "start": 1028,
+          "end": 1244
+        }
+      ],
+      "positive_basis": "在比较时序 GNN 表达能力时，全局时序 GNN 与图时序架构都只表达乘积逻辑的受限片段。",
+      "negative_gap": "同属受限片段不等于二者能表达的片段完全相同。"
+    },
+    {
+      "index": 106,
+      "group": "HcY3fbVDqa",
+      "title": "Non-Parametric State-Space Models Over Datapoints and Sequence Alignments",
+      "category": "匹配条件",
+      "shared": "introduce non-parametric state-space models",
+      "covered": "attain performance comparable to attention-based models while scaling linearly with the data point count",
+      "missing": "attain performance comparable to attention-based models at matched parameter counts while scaling linearly with the data point count",
+      "evidence": [
+        {
+          "sentence_index": 2,
+          "raw_quote": "In this work, we leverage advances in state-space modeling and introduce Non-Parametric State\n Space Models (NPSSM).",
+          "raw_start": 304,
+          "raw_end": 420,
+          "quote": "In this work, we leverage advances in state-space modeling and introduce Non-Parametric State Space Models (NPSSM).",
+          "start": 303,
+          "end": 418
+        },
+        {
+          "sentence_index": 3,
+          "raw_quote": "We find that NPSSMs attain similar performance to existing non-parametric attention-based models while scaling linearly in the number of datapoints.",
+          "raw_start": 421,
+          "raw_end": 569,
+          "quote": "We find that NPSSMs attain similar performance to existing non-parametric attention-based models while scaling linearly in the number of datapoints.",
+          "start": 419,
+          "end": 567
+        }
+      ],
+      "positive_basis": "提出的非参数状态空间模型与注意力方法表现相近，且按数据点数量线性扩展。",
+      "negative_gap": "摘要没有说明比较时模型参数规模是否匹配。"
+    },
+    {
+      "index": 113,
+      "group": "qjoDJjVZxB",
+      "title": "Understanding Contrastive Learning through Variational Analysis and Neural Network Optimization Perspectives",
+      "category": "时间比例",
+      "shared": "analyze clustering dynamics in a network with one hidden layer",
+      "covered": "show that clusters can persist for a substantial training period before convergence to a trivial minimizer",
+      "missing": "show that clusters can persist for more than half of training before convergence to a trivial minimizer",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Our preliminary analysis for a one-hidden layer neural network shows that clustering structure can present itself for a substantial period of time during training, even if it eventually converges to a trivial minimizer.",
+          "raw_start": 997,
+          "raw_end": 1216,
+          "quote": "Our preliminary analysis for a one-hidden layer neural network shows that clustering structure can present itself for a substantial period of time during training, even if it eventually converges to a trivial minimizer.",
+          "start": 997,
+          "end": 1216
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "To substantiate our theoretical insights, we present numerical results that confirm our theoretical predictions.",
+          "raw_start": 1219,
+          "raw_end": 1331,
+          "quote": "To substantiate our theoretical insights, we present numerical results that confirm our theoretical predictions.",
+          "start": 1217,
+          "end": 1329
+        }
+      ],
+      "positive_basis": "单隐层网络的分析表明，聚类结构可在训练期间持续相当长的时间，即使最终收敛到平凡极小点。",
+      "negative_gap": "相当长一段时间未被具体量化为超过训练过程的一半。"
+    },
+    {
+      "index": 115,
+      "group": "NltQraRnbW",
+      "title": "Conditional Diffusion Models are Minimax-Optimal and Manifold-Adaptive for Conditional Distribution Estimation",
+      "category": "误差度量",
+      "shared": "demonstrate adaptation to manifold structure in both data and covariates",
+      "covered": "derive a Wasserstein error bound depending only on intrinsic dimensions",
+      "missing": "derive a total variation error bound depending only on intrinsic dimensions",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "Additionally, we extend our theory by allowing both the data and the covariate variable to potentially admit a low-dimensional manifold structure.",
+          "raw_start": 716,
+          "raw_end": 862,
+          "quote": "Additionally, we extend our theory by allowing both the data and the covariate variable to potentially admit a low-dimensional manifold structure.",
+          "start": 716,
+          "end": 862
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "In this scenario, we demonstrate that the conditional forward-backward diffusion model can adapt to both manifold structures, meaning that the derived estimation error bound (under the Wasserstein metric) depends only on the intrinsic dimensionalities of the data and the covariate.",
+          "raw_start": 863,
+          "raw_end": 1145,
+          "quote": "In this scenario, we demonstrate that the conditional forward-backward diffusion model can adapt to both manifold structures, meaning that the derived estimation error bound (under the Wasserstein metric) depends only on the intrinsic dimensionalities of the data and the covariate.",
+          "start": 863,
+          "end": 1145
+        }
+      ],
+      "positive_basis": "数据与协变量均有低维流形结构时，给出的 Wasserstein 估计误差界只依赖两者的内在维度。",
+      "negative_gap": "摘要前文的全变差最优速率结论不能与后文 Wasserstein 误差界的内在维度适应性互换。"
+    },
+    {
+      "index": 139,
+      "group": "vMfJM9oBYL",
+      "title": "Learning from Preferences and Mixed Demonstrations in General Settings",
+      "category": "序关系",
+      "shared": "learn reward functions from mixed feedback including failed demonstrations",
+      "covered": "model human feedback as reward-rational partial orderings over trajectories",
+      "missing": "model human feedback as reward-rational total orderings over trajectories",
+      "evidence": [
+        {
+          "sentence_index": 4,
+          "raw_quote": "LEOPARD can simultaneously learn from a broad range of data, including negative/failed demonstrations, to effectively learn reward functions in general domains.",
+          "raw_start": 570,
+          "raw_end": 730,
+          "quote": "LEOPARD can simultaneously learn from a broad range of data, including negative/failed demonstrations, to effectively learn reward functions in general domains.",
+          "start": 570,
+          "end": 730
+        },
+        {
+          "sentence_index": 5,
+          "raw_quote": "It does this by modelling the human feedback as reward-rational partial orderings over available trajectories.",
+          "raw_start": 731,
+          "raw_end": 841,
+          "quote": "It does this by modelling the human feedback as reward-rational partial orderings over available trajectories.",
+          "start": 731,
+          "end": 841
+        }
+      ],
+      "positive_basis": "方法学习包含失败演示的多种数据源，并把人类反馈建模为可用轨迹上的奖励理性偏序。",
+      "negative_gap": "偏序可以包含不可比较的轨迹，不能由此要求全序。"
+    },
+    {
+      "index": 148,
+      "group": "jTaxGFy34h",
+      "title": "Robust Wasserstein  $k$-center Clustering: Algorithms and Acceleration",
+      "category": "保证对象",
+      "shared": "compress the dataset into a coreset to save storage and computation",
+      "covered": "theoretically guarantee a close approximation to the full objective on the coreset",
+      "missing": "theoretically guarantee a close approximation to the full objective and its gradient on the coreset",
+      "evidence": [
+        {
+          "sentence_index": 6,
+          "raw_quote": "To alleviate this, we adopt the \\textit{coreset} technique to improve the computational and storage efficiency by compressing the dataset.",
+          "raw_start": 797,
+          "raw_end": 935,
+          "quote": "To alleviate this, we adopt the \\textit{coreset} technique to improve the computational and storage efficiency by compressing the dataset.",
+          "start": 796,
+          "end": 934
+        },
+        {
+          "sentence_index": 7,
+          "raw_quote": "Roughly speaking, this coreset method enables us to calculate the objective value on a small-size coreset, while ensuring a close approximation to the value on the original dataset in theory; thus, it substantially saves the storage and computation resources.",
+          "raw_start": 938,
+          "raw_end": 1197,
+          "quote": "Roughly speaking, this coreset method enables us to calculate the objective value on a small-size coreset, while ensuring a close approximation to the value on the original dataset in theory; thus, it substantially saves the storage and computation resources.",
+          "start": 935,
+          "end": 1194
+        }
+      ],
+      "positive_basis": "用小型核心集压缩数据以减少存储和计算，理论上可近似原始数据集的目标值。",
+      "negative_gap": "目标值的近似保证没有同时承诺梯度近似。"
+    },
+    {
+      "index": 183,
+      "group": "iaHghgG8NR",
+      "title": "Towards an Understanding of Graph Sequence Models",
+      "category": "统计条件",
+      "shared": "tokenize graphs into hierarchical sequences using hierarchical affinity clustering",
+      "covered": "report that GSM++ beats baselines in most benchmark evaluations",
+      "missing": "report that GSM++ beats baselines by a statistically significant margin in most benchmark evaluations",
+      "evidence": [
+        {
+          "sentence_index": 6,
+          "raw_quote": "Building on this observation, we present GSM++, a fast hybrid model that uses the Hierarchical Affinity Clustering (HAC) algorithm to tokenize the graph into hierarchical sequences, and then employs a hybrid architecture of Transformer to encode these sequences.",
+          "raw_start": 1384,
+          "raw_end": 1646,
+          "quote": "Building on this observation, we present GSM++, a fast hybrid model that uses the Hierarchical Affinity Clustering (HAC) algorithm to tokenize the graph into hierarchical sequences, and then employs a hybrid architecture of Transformer to encode these sequences.",
+          "start": 1384,
+          "end": 1646
+        },
+        {
+          "sentence_index": 7,
+          "raw_quote": "Our theoretical and experimental results support the design of GSM++, showing that GSM++ outperforms baselines in most benchmark evaluations.",
+          "raw_start": 1647,
+          "raw_end": 1788,
+          "quote": "Our theoretical and experimental results support the design of GSM++, showing that GSM++ outperforms baselines in most benchmark evaluations.",
+          "start": 1647,
+          "end": 1788
+        }
+      ],
+      "positive_basis": "GSM++ 通过层次亲和聚类生成层次序列，在多数基准评测中超过基线。",
+      "negative_gap": "性能胜出没有提供多数基准均通过统计显著性检验的依据。"
+    },
+    {
+      "index": 207,
+      "group": "LPUr2CexmX",
+      "title": "DO-EM: Density Operator Expectation Maximization",
+      "category": "算力约束",
+      "shared": "compare image generation by a density operator model with larger classical models on MNIST",
+      "covered": "report a 40 to 60 percent reduction in Frechet Inception Distance",
+      "missing": "report a 40 to 60 percent reduction in Frechet Inception Distance at matched training compute",
+      "evidence": [
+        {
+          "sentence_index": 6,
+          "raw_quote": "Finally, we present Quantum Interleaved Deep Boltzmann Machines (**QiDBMs**), a **DOM** that can be trained with the same resources as a DBM.",
+          "raw_start": 1488,
+          "raw_end": 1629,
+          "quote": "Finally, we present Quantum Interleaved Deep Boltzmann Machines (**QiDBMs**), a **DOM** that can be trained with the same resources as a DBM.",
+          "start": 1488,
+          "end": 1629
+        },
+        {
+          "sentence_index": 7,
+          "raw_quote": "When trained with **DO-EM** under Contrastive Divergence, a **QiDBM** outperforms larger classical DBMs in image generation on the MNIST dataset, achieving a 40–60% reduction in the Fréchet Inception Distance.",
+          "raw_start": 1630,
+          "raw_end": 1839,
+          "quote": "When trained with **DO-EM** under Contrastive Divergence, a **QiDBM** outperforms larger classical DBMs in image generation on the MNIST dataset, achieving a 40–60% reduction in the Fréchet Inception Distance.",
+          "start": 1630,
+          "end": 1839
+        }
+      ],
+      "positive_basis": "在 MNIST 图像生成中，密度算子模型比更大的经典 DBM 降低了 40% 至 60% 的 FID。",
+      "negative_gap": "训练所需资源可与 DBM 相同，不保证实验中与更大基线精确匹配了训练算力。"
+    }
+  ]
+}

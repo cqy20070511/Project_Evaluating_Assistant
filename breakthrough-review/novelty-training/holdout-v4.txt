@@ -1,0 +1,32 @@
+160 4|perform blind unlearning using neural network sparsity|combine an ascent step with targeted reinitialization and fine-tuning|combine an ascent step with targeted reinitialization and low-rank fine-tuning
+161 5|discover causal structure under non-stationarity|infer the number of regimes and a graph per regime|infer the number of regimes and a linear graph model per regime
+162 3|introduce randomization into transformer models|learn randomized algorithms from data and objectives|learn randomized algorithms from unlabeled data alone
+163 9|disentangle features at sentence and token levels|separate retained and injected text features|separate retained and injected text features with orthogonality constraints
+165 3|formulate policy optimization as a two-player game|use no-regret self-play to approximate a Nash policy|use asynchronous no-regret self-play to approximate a Nash policy
+166 0|enable single-step generation with direct models|map initial noise to intermediate latent states|map initial noise to intermediate latent states with an invertible mapping
+167 5|fit high-resolution audiovisual data|learn instance-specific latent codes with a single backbone|learn binary instance-specific latent codes with a single backbone
+169 2|restore shape and texture from multiple views|generate paired incomplete and complete 3D samples automatically|generate paired samples automatically from real fracture scans
+172 4|measure uncertainty by perturbing intermediate hidden activations|improve detection accuracy over sampling|improve detection accuracy over sampling at equal inference cost
+174 4|refine workflows using Monte Carlo tree search|report an average improvement of 5.7 percent across six datasets|report an improvement of at least 5.7 percent on each of six datasets
+176 2|predict object dynamics on a tray after impact|infer object stability following the impact|infer object stability following two sequential impacts
+177 3|evaluate control through model interventions|unify four interpretability methods in an encoder-decoder framework|unify four interpretability methods in a variational encoder-decoder framework
+180 4|reduce gradient variance in conformal training|demonstrate faster convergence and smaller prediction sets|demonstrate faster convergence and smaller prediction sets under covariate shift
+181 1|cast subgraph selection as a knapsack problem|balance semantic relevance and structural redundancy under a size budget|balance semantic relevance and structural redundancy under a real-time latency budget
+182 2|evaluate multi-step tool use with ToolComp|include process supervision labels and final answers|include independently double-annotated process supervision labels and final answers
+184 7|append a rethinking trigger to reinforcement learning rollouts|achieve 80.4 percent on MathVista|achieve 80.4 percent on MathVista without any image input
+186 4|train a language model with varying response quality|provide theory and experiments for multi-fidelity alignment|provide theory and multilingual experiments for multi-fidelity alignment
+188 3|use information bottlenecks for dataset condensation|combine synthetic datasets with varying images per class|combine synthetic datasets with geometrically spaced images per class
+189 2|tokenize speech using double-codebook clustering|extract speaker-invariant tokens rich in phonetic information|extract speaker-invariant tokens rich in phonetic information at 10 Hz
+190 3|extend the imagination horizon with limited transition steps|build a long short-term world model|build a deterministic long short-term world model
+191 3|evaluate data generation agents in teacher environments|use a generation policy and an engine to implement the plan|use a generation policy and a rule-based engine to implement the plan
+192 2|compute local inconsistency from unlabeled data|connect local inconsistency to the Fisher information matrix and loss Hessian|prove equality between local inconsistency and the trace of the loss Hessian
+193 0|use cascaded test-time training modules for long-term forecasting|outperform Mamba-based TimeMachine on benchmark data|outperform Mamba-based TimeMachine on streaming data with missing values
+195 2|learn B-spline control points with a neural network|compute physics-informed losses analytically|compute physics-informed losses analytically on adaptive nonuniform meshes
+198 3|learn time series representations with dynamic contrastive learning|define positive pairs using adjacent time steps|define positive pairs using randomly selected nonadjacent time steps
+199 3|use hint marginalization for language model reasoning|estimate the answer distribution by Monte Carlo sampling|estimate the answer distribution by stratified Monte Carlo sampling
+200 2|use time dilation to study a learned velocity field|identify two phases of high-level and low-level feature learning|identify two phases of equal duration for high-level and low-level feature learning
+202 2|study transformer block coupling through Jacobians|find a positive correlation between coupling and performance|find a positive partial correlation after controlling for training data size
+204 2|extract pseudo-tactile information from point clouds|localize fingertip contact points in real time|localize fingertip contact points in real time through transparent surfaces
+208 2|generate explanations for sparse coder latents|patch language-model simulated activations into the forward pass|patch simulated activations into every attention head simultaneously
+209 4|modify pooling and convolution operations|replace numerically unstable voxels with NaNs|replace numerically unstable voxels with NaNs using a learned threshold
+210 2|derive a regret bound using Rademacher complexity|use Gaussian mixture models for graph augmentation|use diagonal-covariance Gaussian mixture models for graph augmentation

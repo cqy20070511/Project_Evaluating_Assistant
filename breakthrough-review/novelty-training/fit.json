@@ -1,0 +1,54 @@
+{
+  "model": "85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+  "tokens": [
+    56,
+    45
+  ],
+  "groups": [
+    "cache",
+    "ranking",
+    "forecast",
+    "speech",
+    "citation",
+    "graph",
+    "vision",
+    "evidence",
+    "dialog",
+    "tabular",
+    "translation",
+    "retrieval",
+    "fairness",
+    "calibration",
+    "robot",
+    "compression",
+    "clustering",
+    "search",
+    "audio",
+    "planning"
+  ],
+  "cv_errors": {
+    "0.1": 19,
+    "0.01": 17,
+    "0.001": 8,
+    "0.0001": 8,
+    "1e-05": 8
+  },
+  "reg": 0.001,
+  "delta_norm": 0.06154172360427946,
+  "train_labels": [
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "sha256": {
+    "train.txt": "c31e04fcca578ed0029729dc81950ec3ae946696de40afc81db7390443b3a2d8",
+    "test.txt": "68cae83b177df3be00d7b56b174f56a4c1813905e0bd2be29623f7ac798e02fd",
+    "engine.py": "bf51cf886190a1012222b401e41081e6dd2ec0f54ee6eeb4fcbcd88bef4f2252",
+    "extract.py": "9e1c2123920acafb56499060667c291af638f4a869a2e0d4bef511311a805aba",
+    "fit.py": "98794f5b0cef410ba13c6f719012cc3096cdc2556a5c9f9c2f6f977ff5d38ed1",
+    "head.npy": "90dde3d2cf1b7da85068b37ca75a0c12fd1a38a99dec946b62228e52e4e21189",
+    "tuned.npy": "e7136dac3c799d42349a2f467a861bedee2dc41f0675c8131dd69cbeeb427ffc"
+  }
+}

@@ -1,0 +1,32 @@
+53 3|update magnitude and syndrome embeddings separately|iterate using two masked cross-attention blocks|iterate using two masked cross-attention blocks with shared parameters
+56 4|simulate financial markets with a generative model|generate controllable orders interactively|generate controllable orders interactively at millisecond resolution
+57 5|generate consistent images without further training|combine all prompts into one diffusion input|combine all prompts into one weighted diffusion input
+59 2|reuse cached plan templates across similar tasks|match requests to plans using extracted keywords|match requests to plans using multilingual keyword extraction
+60 3|adapt task order for continual learning evaluation|search a tree to select challenging sequences|use Monte Carlo tree search to select challenging sequences
+61 6|evaluate on images from 32 generators|improve open-world accuracy and generalization|improve open-world accuracy for every generator
+63 4|speed up planning through parallel rollouts|shorten rollouts by coarsening trajectories|shorten rollouts by learned trajectory coarsening
+67 3|separate noisy examples from normal ones|shorten candidate label sets for both groups|shorten both candidate sets by a fixed fraction
+68 1|study object hallucinations in multimodal models|find visual recognition in earlier layers despite output errors|find visual recognition in every earlier layer despite output errors
+69 5|encode graph trajectories with conditional neural processes|combine these processes with a neural operator|combine these processes with a Fourier neural operator
+71 3|refine imitation policies during online interactions|use residual policies and controlled exploration|use residual policies and uncertainty-guided exploration
+72 2|compare manuscripts pairwise with language model agents|aggregate comparisons to assess relative quality|aggregate comparisons with a Bradley-Terry model
+74 0|estimate monocular depth using Stable Diffusion priors|use self-supervision to improve prediction sharpness|use temporal self-supervision to improve prediction sharpness
+75 0|benchmark data-driven hypothesis discovery|formalize the multistep discovery process|formalize discovery with a fixed five-step protocol
+76 2|introduce MReQ as a post-training method|reduce the frame rate of pretrained NAC models|halve the frame rate of pretrained NAC models
+78 4|augment training with states from unfamiliar partnerships|demonstrate coordination of independently trained agents in Overcooked|demonstrate coordination with human partners in Overcooked
+79 2|combine image latents and a high-level token for denoising|generate coherent image-class pairs from pure noise|generate coherent image-class pairs from pure noise in one step
+81 1|test preference following in long conversations|curate 3000 preference-query pairs across 20 topics|balance 3000 preference-query pairs evenly across 20 topics
+83 2|evaluate Algorithm 4 for the minimax path problem|compare its implementation with several other algorithms|compare against several algorithms under identical memory budgets
+88 5|use gradual binary search for quantization|quantize weights activations and KV caches to three bits|quantize weights activations and KV caches to three bits without calibration data
+89 3|detect sandbagging through weight perturbations|vary the magnitude of injected noise|vary the magnitude of Gaussian noise
+91 2|simulate heterogeneous dynamical systems|test on moving particles and vector fields|test on charged particles and vector fields
+93 4|factorize the full gradient using a fixed reconstruction matrix|synchronize client matrices with a shared random seed|synchronize client matrices with a new shared seed each round
+94 6|improve long-distance retrieval with pretraining and fine-tuning|validate on a hierarchy from WordNet|validate on a multilingual hierarchy from WordNet
+95 2|combine ReLU with FIRE encodings|fine-tune existing models for long-context inference|fine-tune only attention projections for long-context inference
+96 1|use a hypernetwork to propagate injected knowledge|transform gradients for multi-hop question answering|transform gradients for cross-lingual multi-hop question answering
+97 0|adapt language models to author styles from few examples|encode model weights in a variational autoencoder|encode model weights in a conditional variational autoencoder
+98 4|combine state space and diffusion models|outperform baselines on Crafter and ViZDoom|outperform baselines on Crafter and ViZDoom at equal compute
+100 6|steer language models between code and text|discuss runtime and token cost for three methods|measure runtime and token cost for three methods across GPU types
+102 3|merge speech representations into syllable-like units|refine representations iteratively using distillation|refine representations iteratively using self-distillation
+104 0|control Android apps from a textual goal|use a history of screenshots and UI trees|use a history of screenshots and anonymized UI trees
+109 4|retrieve subgraphs using graph attention|model interactions between query context and relation types|model bilinear interactions between query context and relation types
